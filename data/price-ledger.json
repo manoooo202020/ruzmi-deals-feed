@@ -1,7 +1,1858 @@
 {
   "schemaVersion": 1,
-  "updatedAt": 1797699145648,
+  "updatedAt": 1797714416254,
   "items": {
+    "https://dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 21,
+      "minPrice": 21,
+      "maxPrice": 21,
+      "medianPrice": 21,
+      "samples": [
+        21,
+        21,
+        21
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 900,
+      "minPrice": 900,
+      "maxPrice": 900,
+      "medianPrice": 900,
+      "regularMax": 1800,
+      "samples": [
+        900,
+        900,
+        900,
+        900
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/products/Jomgand/Jomgand-3-750-A-12-V-Portable-Jump-Starter/562704.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 29,
+      "minPrice": 29,
+      "maxPrice": 29,
+      "medianPrice": 29,
+      "regularMax": 69.95,
+      "samples": [
+        29,
+        29
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Vamvo-Portable-1080-P-Mini-Projector-w-Wi-Fi-HDMI-USB-for-76-free-shipping/22501039.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 76,
+      "minPrice": 76,
+      "maxPrice": 76,
+      "medianPrice": 76,
+      "samples": [
+        76,
+        76
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Double-Base-65-3-Adjustable-Head-Floor-Lamp-for-46-free-shipping/22489849.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 46,
+      "minPrice": 46,
+      "maxPrice": 46,
+      "medianPrice": 46,
+      "samples": [
+        46,
+        46,
+        46,
+        46
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 36,
+      "minPrice": 36,
+      "maxPrice": 36,
+      "medianPrice": 36,
+      "regularMax": 60,
+      "samples": [
+        36,
+        36,
+        36
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20532636-cincom-cm-018a-calf-foot-air-compression-massager-with-3-intensity-levels-2-extension-39": {
+      "currency": "USD",
+      "lastPrice": 39,
+      "minPrice": 39,
+      "maxPrice": 39,
+      "medianPrice": 39,
+      "samples": [
+        39,
+        39
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20538585-2-pack-taiofan-magnetic-rechargeable-electric-hand-warmers-w-led-display-various-6-99-free-shipping-w-prime-or-on-35": {
+      "currency": "USD",
+      "lastPrice": 7,
+      "minPrice": 7,
+      "maxPrice": 7,
+      "medianPrice": 7,
+      "samples": [
+        7,
+        7
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Nakiri-Chef-Knife-for-19-free-shipping-w-Prime/22501054.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 19,
+      "minPrice": 19,
+      "maxPrice": 19,
+      "medianPrice": 19,
+      "regularMax": 22,
+      "samples": [
+        19,
+        19
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://townteam.com/products/5639011834": {
+      "currency": "EGP",
+      "lastPrice": 299,
+      "minPrice": 299,
+      "maxPrice": 299,
+      "medianPrice": 299,
+      "regularMax": 1799,
+      "samples": [
+        299,
+        299,
+        299,
+        299,
+        299,
+        299,
+        299,
+        299,
+        299,
+        299
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/products/Oukitel/Oukitel-WP68-Air-5-G-Rugged-Smartphone/559822.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 350,
+      "minPrice": 350,
+      "maxPrice": 350,
+      "medianPrice": 350,
+      "samples": [
+        350,
+        350
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20467608-men-heated-vest-with-16000mah-battery-pack-included-electric-vests-15-heating-zone-3-heating-levels-machine-washable-up-to-12h-runtime-47-99": {
+      "currency": "USD",
+      "lastPrice": 48,
+      "minPrice": 48,
+      "maxPrice": 48,
+      "medianPrice": 48,
+      "regularMax": 99.99,
+      "samples": [
+        48,
+        48
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20558421-giraffe-tools-dream-garage-bundle-of-air-hose-reel-and-cord-reel-139-99-free-shipping-costco-com": {
+      "currency": "USD",
+      "lastPrice": 140,
+      "minPrice": 140,
+      "maxPrice": 140,
+      "medianPrice": 140,
+      "samples": [
+        140
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20560173-the-north-face-berkeley-field-bag-timber-tan-tnf-black-23-48-free-shipping-w-prime-or-on-35": {
+      "currency": "USD",
+      "lastPrice": 23.5,
+      "minPrice": 23.5,
+      "maxPrice": 23.5,
+      "medianPrice": 23.5,
+      "regularMax": 35,
+      "samples": [
+        23.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20554926-2x-1kg-creality-hyper-abs-3d-printer-filament-14-53-w-prime-s-h-more": {
+      "currency": "USD",
+      "lastPrice": 12.8,
+      "minPrice": 12.8,
+      "maxPrice": 12.8,
+      "medianPrice": 12.8,
+      "samples": [
+        12.8
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20560398-59-82-31l-the-north-face-surge-commuter-laptop-backpack-timber-tan-at-amazon": {
+      "currency": "USD",
+      "lastPrice": 59.8,
+      "minPrice": 59.8,
+      "maxPrice": 59.8,
+      "medianPrice": 59.8,
+      "samples": [
+        59.8
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20558733-apple-macbook-pro-16-2-m4-pro-24gb-ram-512gb-ssd-2159-10": {
+      "currency": "USD",
+      "lastPrice": 2159,
+      "minPrice": 2159,
+      "maxPrice": 2159,
+      "medianPrice": 2159,
+      "samples": [
+        2159
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20555457-govee-table-lamp-2-pro-x-sound-by-jbl-79-99-lowes-free-shipping-for-members": {
+      "currency": "USD",
+      "lastPrice": 80,
+      "minPrice": 80,
+      "maxPrice": 80,
+      "medianPrice": 80,
+      "samples": [
+        80
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20389590-3-port-talix-20000mah-140w-usb-c-power-bank-2x-usb-c-usb-a-35-free-s-h": {
+      "currency": "USD",
+      "lastPrice": 35,
+      "minPrice": 35,
+      "maxPrice": 35,
+      "medianPrice": 35,
+      "samples": [
+        35
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20551893-batiste-dry-shampoo-3-81-oz-various-as-low-as-2-for-2-49": {
+      "currency": "USD",
+      "lastPrice": 2.5,
+      "minPrice": 2.5,
+      "maxPrice": 2.5,
+      "medianPrice": 2.5,
+      "regularMax": 10,
+      "samples": [
+        2.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20558205-19-97-fs-hd-dewalt-maxfit-impact-right-angle-magnetic-attachment-free-30-pack-phillips-bit-or-15-pack-t25-hd": {
+      "currency": "USD",
+      "lastPrice": 19.95,
+      "minPrice": 19.95,
+      "maxPrice": 19.95,
+      "medianPrice": 19.95,
+      "samples": [
+        19.95
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20552280-select-google-accts-256gb-google-pixel-11-pro-unlocked-smartphone-674-free-s-h": {
+      "currency": "USD",
+      "lastPrice": 674,
+      "minPrice": 674,
+      "maxPrice": 674,
+      "medianPrice": 674,
+      "samples": [
+        674
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20559078-cap-barbell-abdominal-wheel-black-gray-4-73-free-s-h-w-prime-or-35": {
+      "currency": "USD",
+      "lastPrice": 4.75,
+      "minPrice": 4.75,
+      "maxPrice": 4.75,
+      "medianPrice": 4.75,
+      "samples": [
+        4.75
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20559723-costco-at-t-port-in-4x-iphone-18-pro-256gb-no-trade-in-4-lines-101-mo-400-shop-card": {
+      "currency": "USD",
+      "lastPrice": 400,
+      "minPrice": 400,
+      "maxPrice": 400,
+      "medianPrice": 400,
+      "samples": [
+        400
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20559600-60-wm-cash-lego-icons-back-to-the-future-time-machine-1872-pcs-10300-170": {
+      "currency": "USD",
+      "lastPrice": 60,
+      "minPrice": 60,
+      "maxPrice": 60,
+      "medianPrice": 60,
+      "regularMax": 170,
+      "samples": [
+        60
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20532093-yeti-tundra-45-rotomolded-hard-cooler-pace-purple-blue-211-25-free-shipping": {
+      "currency": "USD",
+      "lastPrice": 211.25,
+      "minPrice": 211.25,
+      "maxPrice": 211.25,
+      "medianPrice": 211.25,
+      "samples": [
+        211.25
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20510535-faogo-w23-130-000-rpm-cordless-electric-air-duster-w-4-nozzles-16-20": {
+      "currency": "USD",
+      "lastPrice": 16.2,
+      "minPrice": 16.2,
+      "maxPrice": 16.2,
+      "medianPrice": 16.2,
+      "samples": [
+        16.2
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://slickdeals.net/f/20551089-logitech-m330-silent-wireless-optical-mouse-with-quiet-clicks-13": {
+      "currency": "USD",
+      "lastPrice": 13,
+      "minPrice": 13,
+      "maxPrice": 13,
+      "medianPrice": 13,
+      "samples": [
+        13
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Womens-Fuzzy-Socks-7-Pack-for-7-40-free-shipping-w-35/22464848.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 7.4,
+      "minPrice": 7.4,
+      "maxPrice": 7.4,
+      "medianPrice": 7.4,
+      "regularMax": 35,
+      "samples": [
+        7.4
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 60,
+      "minPrice": 60,
+      "maxPrice": 60,
+      "medianPrice": 60,
+      "samples": [
+        60
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22519337.html?iref=rss": {
+      "currency": "USD",
+      "lastPrice": 65,
+      "minPrice": 65,
+      "maxPrice": 65,
+      "medianPrice": 65,
+      "samples": [
+        65
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/lindt-christmas-bear-100g-or-200g-heron-foods-5069523": {
+      "currency": "GBP",
+      "lastPrice": 1.5,
+      "minPrice": 1.5,
+      "maxPrice": 1.5,
+      "medianPrice": 1.5,
+      "samples": [
+        1.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/lego-star-wars-brick-built-star-wars-logo-75407-voucher-price-5069189": {
+      "currency": "GBP",
+      "lastPrice": 38,
+      "minPrice": 38,
+      "maxPrice": 38,
+      "medianPrice": 38,
+      "samples": [
+        38
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/samsung-m70h-50-ue50m70h-ao-member-price-ps319-5068963": {
+      "currency": "GBP",
+      "lastPrice": 349,
+      "minPrice": 349,
+      "maxPrice": 349,
+      "medianPrice": 349,
+      "samples": [
+        349
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/lu-lu-le-petit-chocolat-chocolate-biscuits-100g-5069574": {
+      "currency": "GBP",
+      "lastPrice": 1.25,
+      "minPrice": 1.25,
+      "maxPrice": 1.25,
+      "medianPrice": 1.25,
+      "samples": [
+        1.25
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/amazon-essentials-mens-slim-fit-quick-dry-stretch-trousers-29w-5068455": {
+      "currency": "GBP",
+      "lastPrice": 5.35,
+      "minPrice": 5.35,
+      "maxPrice": 5.35,
+      "medianPrice": 5.35,
+      "samples": [
+        5.35
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/delonghi-magnifica-evo-next-2-free-descaling-pack-twin-500ml-5069417": {
+      "currency": "GBP",
+      "lastPrice": 322.15,
+      "minPrice": 322.15,
+      "maxPrice": 322.15,
+      "medianPrice": 322.15,
+      "samples": [
+        322.15
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/hot-wheels-formula-1-2025-10-pack-5068992": {
+      "currency": "GBP",
+      "lastPrice": 10.99,
+      "minPrice": 10.99,
+      "maxPrice": 10.99,
+      "medianPrice": 10.99,
+      "samples": [
+        10.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/aoc-agon-ag274qg-27-inch-qhd-gaming-monitor-240hz-1ms-gtg-ips-hdr-600-g-sync-ultimate-5069493": {
+      "currency": "GBP",
+      "lastPrice": 145.6,
+      "minPrice": 145.6,
+      "maxPrice": 145.6,
+      "medianPrice": 145.6,
+      "samples": [
+        145.6
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/crunchyroll-sub-fan-ps299-pmonth-for-4-months-mega-fan-ps349-pmonth-for-4-months-ultimate-ps499-pmonth-for-4-months-5068974": {
+      "currency": "GBP",
+      "lastPrice": 2.99,
+      "minPrice": 2.99,
+      "maxPrice": 2.99,
+      "medianPrice": 2.99,
+      "regularMax": 3.49,
+      "samples": [
+        2.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/mcdonalds-happy-meals-ps299-on-the-app-5069467": {
+      "currency": "GBP",
+      "lastPrice": 2.99,
+      "minPrice": 2.99,
+      "maxPrice": 2.99,
+      "medianPrice": 2.99,
+      "samples": [
+        2.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/pioneer-dj-dm-40d-4-desktop-monitor-system-black-5067399": {
+      "currency": "GBP",
+      "lastPrice": 119,
+      "minPrice": 119,
+      "maxPrice": 119,
+      "medianPrice": 119,
+      "samples": [
+        119
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/iceland-winterberry-cheesecake-890g-online-only-5069263": {
+      "currency": "GBP",
+      "lastPrice": 2.5,
+      "minPrice": 2.5,
+      "maxPrice": 2.5,
+      "medianPrice": 2.5,
+      "samples": [
+        2.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/nintendo-switch-2-console-the-legend-of-zelda-ocarina-of-time-nintendo-switch-sports-resort-5069515": {
+      "currency": "GBP",
+      "lastPrice": 459.99,
+      "minPrice": 459.99,
+      "maxPrice": 459.99,
+      "medianPrice": 459.99,
+      "samples": [
+        459.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/veltins-german-pilsner-5ltr-mini-keg-48-abv-5069540": {
+      "currency": "GBP",
+      "lastPrice": 10,
+      "minPrice": 10,
+      "maxPrice": 10,
+      "medianPrice": 10,
+      "samples": [
+        10
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/nninja-76l-air-fryer-5069427": {
+      "currency": "GBP",
+      "lastPrice": 69.55,
+      "minPrice": 69.55,
+      "maxPrice": 69.55,
+      "medianPrice": 69.55,
+      "samples": [
+        69.55
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/acoustic-wall-panels-self-adhesive-118118035-brick-pattern-sound-proofing-panels-sold-by-tonordirect-uk-fba-5069543": {
+      "currency": "GBP",
+      "lastPrice": 19.98,
+      "minPrice": 19.98,
+      "maxPrice": 19.98,
+      "medianPrice": 19.98,
+      "samples": [
+        19.98
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/samsung-37-viewfinity-s70d-uhd-monitor-ls37d702eauxxu-5068438": {
+      "currency": "GBP",
+      "lastPrice": 209.99,
+      "minPrice": 209.99,
+      "maxPrice": 209.99,
+      "medianPrice": 209.99,
+      "samples": [
+        209.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/direct-air-canada-return-flights-from-london-heathrow-to-toronto-from-ps388-eg-feb-10-17-5069336": {
+      "currency": "GBP",
+      "lastPrice": 388,
+      "minPrice": 388,
+      "maxPrice": 388,
+      "medianPrice": 388,
+      "samples": [
+        388
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/loctite-universal-strong-all-purpose-1-x-3g-5069148": {
+      "currency": "GBP",
+      "lastPrice": 1.5,
+      "minPrice": 1.5,
+      "maxPrice": 1.5,
+      "medianPrice": 1.5,
+      "samples": [
+        1.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/jean-paul-gaultier-testers-intense-eau-de-parfum-100ml-scandal-edp-80ml-ps4271-classique-edt-100ml-scandal-intense-edp-80ml-ps4477-5068825": {
+      "currency": "GBP",
+      "lastPrice": 38.48,
+      "minPrice": 38.48,
+      "maxPrice": 38.48,
+      "medianPrice": 38.48,
+      "regularMax": 44.77,
+      "samples": [
+        38.48
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/milwaukee-empty-case-for-m12bd-0-screw-driver-5068023": {
+      "currency": "GBP",
+      "lastPrice": 1.49,
+      "minPrice": 1.49,
+      "maxPrice": 1.49,
+      "medianPrice": 1.49,
+      "samples": [
+        1.49
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/pokemon-legends-z-a-nintendo-switch-2-5069046": {
+      "currency": "GBP",
+      "lastPrice": 39.99,
+      "minPrice": 39.99,
+      "maxPrice": 39.99,
+      "medianPrice": 39.99,
+      "samples": [
+        39.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/bebok-invasion-free-to-keep-xbox-one-xbox-series-xs-pc-5069555": {
+      "currency": "GBP",
+      "lastPrice": 3.79,
+      "minPrice": 3.79,
+      "maxPrice": 3.79,
+      "medianPrice": 3.79,
+      "samples": [
+        3.79
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/elizabeth-shaw-milk-chocolate-mint-flutes-105g-5061971": {
+      "currency": "GBP",
+      "lastPrice": 1,
+      "minPrice": 1,
+      "maxPrice": 1,
+      "medianPrice": 1,
+      "samples": [
+        1
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/the-plucky-squire-5069386": {
+      "currency": "GBP",
+      "lastPrice": 6.69,
+      "minPrice": 6.69,
+      "maxPrice": 6.69,
+      "medianPrice": 6.69,
+      "samples": [
+        6.69
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/workpro-21pc-screwdriver-setslphfree-cc-5069553": {
+      "currency": "GBP",
+      "lastPrice": 3.5,
+      "minPrice": 3.5,
+      "maxPrice": 3.5,
+      "medianPrice": 3.5,
+      "samples": [
+        3.5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/angostura-1787-15-year-old-special-reserve-40-abv-70cl-5069507": {
+      "currency": "GBP",
+      "lastPrice": 23.18,
+      "minPrice": 23.18,
+      "maxPrice": 23.18,
+      "medianPrice": 23.18,
+      "samples": [
+        23.18
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/fitness-boxing-fist-of-the-north-star-nintendo-switch-game-pegi-12-5069447": {
+      "currency": "GBP",
+      "lastPrice": 3.99,
+      "minPrice": 3.99,
+      "maxPrice": 3.99,
+      "medianPrice": 3.99,
+      "samples": [
+        3.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/official-atari-joystick-decanter-set-with-2-x-atari-whisky-glasses-and-cx78-games-pad-tray-sb-you-tec-fba-choose-other-sellers-5069508": {
+      "currency": "GBP",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://hotukdeals.com/deals/no-more-heroes-nintendo-switch-ps449-at-nintendo-eshop-was-ps1799-5069285": {
+      "currency": "GBP",
+      "lastPrice": 4.49,
+      "minPrice": 4.49,
+      "maxPrice": 4.49,
+      "medianPrice": 4.49,
+      "samples": [
+        4.49
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/2-sackkarren-mit-50-rabatt-von-pallit-2898336": {
+      "currency": "EUR",
+      "lastPrice": 39.27,
+      "minPrice": 39.27,
+      "maxPrice": 39.27,
+      "medianPrice": 39.27,
+      "samples": [
+        39.27
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/gog-ufo-enemy-unknown-x-com-ufo-defense-strategie-klassiker-drm-frei-2898580": {
+      "currency": "EUR",
+      "lastPrice": 1.25,
+      "minPrice": 1.25,
+      "maxPrice": 1.25,
+      "medianPrice": 1.25,
+      "samples": [
+        1.25
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/wadgassen-deutsches-zeitungsmuseum-am-3-januar-gratis-statt-5-eur-comic-originale-von-bernd-kissel-2898146": {
+      "currency": "EUR",
+      "lastPrice": 5,
+      "minPrice": 5,
+      "maxPrice": 5,
+      "medianPrice": 5,
+      "samples": [
+        5
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/amazon-prime-fairy-tail-2-ps5-2898395": {
+      "currency": "EUR",
+      "lastPrice": 19.44,
+      "minPrice": 19.44,
+      "maxPrice": 19.44,
+      "medianPrice": 19.44,
+      "samples": [
+        19.44
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/30eur-deutsche-bahn-geschenkkarte-fur-27eur-2889339": {
+      "currency": "EUR",
+      "lastPrice": 27,
+      "minPrice": 27,
+      "maxPrice": 27,
+      "medianPrice": 27,
+      "regularMax": 30,
+      "samples": [
+        27
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/wahl-home-pro-3-in-1-haar-bart-nasentrimmer-set-netzbetrieb-10-aufsteckkamme-prazisionsgeschliffene-klingen-zubehor-inklusive-2898409": {
+      "currency": "EUR",
+      "lastPrice": 28.99,
+      "minPrice": 28.99,
+      "maxPrice": 28.99,
+      "medianPrice": 28.99,
+      "samples": [
+        28.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/winmau-firestorm-flame-parallel-steeldarts-22g-2898410": {
+      "currency": "EUR",
+      "lastPrice": 46.99,
+      "minPrice": 46.99,
+      "maxPrice": 46.99,
+      "medianPrice": 46.99,
+      "samples": [
+        46.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/nintendo-eshop-mittelerde-shadow-of-mordor-game-of-the-year-edition-switch-2-fur-499eur-75-2898594": {
+      "currency": "EUR",
+      "lastPrice": 4.99,
+      "minPrice": 4.99,
+      "maxPrice": 4.99,
+      "medianPrice": 4.99,
+      "samples": [
+        4.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/expert-astro-bot-ps5-physisch-fur-25-eur-inkl-versand-lieferung-bis-weihnachten-2898602": {
+      "currency": "EUR",
+      "lastPrice": 25,
+      "minPrice": 25,
+      "maxPrice": 25,
+      "medianPrice": 25,
+      "samples": [
+        25
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/prime-jack-jones-male-chino-hose-relaxed-fit-98-baumwolle-fast-alle-grossen-jpstkane-barret-chinohose-2898490": {
+      "currency": "EUR",
+      "lastPrice": 20.3,
+      "minPrice": 20.3,
+      "maxPrice": 20.3,
+      "medianPrice": 20.3,
+      "samples": [
+        20.3
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/braun-multigroom-all-in-one-series-3-aio3545-8-in-1-bart-haarschneider-fur-2499-eur-i-prime-2898478": {
+      "currency": "EUR",
+      "lastPrice": 24.99,
+      "minPrice": 24.99,
+      "maxPrice": 24.99,
+      "medianPrice": 24.99,
+      "samples": [
+        24.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2-at-nintendo-eshop-2898402": {
+      "currency": "EUR",
+      "lastPrice": 7.49,
+      "minPrice": 7.49,
+      "maxPrice": 7.49,
+      "medianPrice": 7.49,
+      "samples": [
+        7.49
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/fragrade-lattafa-liam-grey-eau-de-parfum-100ml-cremig-susser-duft-mit-feige-und-schwarzem-tee-parfumo-unisex-topliste-platz-75-2898596": {
+      "currency": "EUR",
+      "lastPrice": 26.99,
+      "minPrice": 26.99,
+      "maxPrice": 26.99,
+      "medianPrice": 26.99,
+      "samples": [
+        26.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/belkin-45w-usb-c-ladegerat-sehr-kompakt-inkl-power-delivery-31-2j-garantie-und-2000eur-versicherung-auf-angeschlossene-gerate-2845828": {
+      "currency": "EUR",
+      "lastPrice": 12.99,
+      "minPrice": 12.99,
+      "maxPrice": 12.99,
+      "medianPrice": 12.99,
+      "samples": [
+        12.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/borderlands-4-echobot-collectors-edition-ohne-spiel-mit-beleuchteter-spielfigur-2898477": {
+      "currency": "EUR",
+      "lastPrice": 90.94,
+      "minPrice": 90.94,
+      "maxPrice": 90.94,
+      "medianPrice": 90.94,
+      "samples": [
+        90.94
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/19-mwst-aktion-auf-tv-und-hifi-lg-oled77g58lw-evo-g5-oled-tv-77-zoll-195-cm-alle-epert-klein-filialen-bei-abhholung-lokal-2898599": {
+      "currency": "EUR",
+      "lastPrice": 1931.85,
+      "minPrice": 1931.85,
+      "maxPrice": 1931.85,
+      "medianPrice": 1931.85,
+      "samples": [
+        1931.85
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/pokemon-30th-celebration-premium-deck-set-nachtara-psiana-amazon-jp-einladung-2898582": {
+      "currency": "EUR",
+      "lastPrice": 35.78,
+      "minPrice": 35.78,
+      "maxPrice": 35.78,
+      "medianPrice": 35.78,
+      "samples": [
+        35.78
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/thomas-muller-erdinger-weissbrau-pokal-glas-weissbier-the-legend-edition-vancouver-whitecaps-2898510": {
+      "currency": "EUR",
+      "lastPrice": 9.3,
+      "minPrice": 9.3,
+      "maxPrice": 9.3,
+      "medianPrice": 9.3,
+      "samples": [
+        9.3
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/gravel-bike-ktm-gravelator-elite-carbon-rahmenlrsgrx-di292kg-2026-2-farbenxslxl-2898575": {
+      "currency": "EUR",
+      "lastPrice": 1.999,
+      "minPrice": 1.999,
+      "maxPrice": 1.999,
+      "medianPrice": 1.999,
+      "samples": [
+        1.999
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/istanbul-turkei-3-nachte-im-zentralen-5-hotel-inkl-direktflug-fruhstuck-2-pers-ab-179eur-pp-alleinreisende-ab-222eur-jan-2898588": {
+      "currency": "EUR",
+      "lastPrice": 358,
+      "minPrice": 358,
+      "maxPrice": 358,
+      "medianPrice": 358,
+      "samples": [
+        358
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/1597-mwst-aktion-tcl-85c89l-sqd-mini-led-tv-85-zoll-215-cm-4k-uhd-smart-tv-6000-nits-in-allen-expert-klein-filialen-bei-abholung-2898581": {
+      "currency": "EUR",
+      "lastPrice": 1.676,
+      "minPrice": 1.676,
+      "maxPrice": 1.676,
+      "medianPrice": 1.676,
+      "samples": [
+        1.676
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/azul-der-sommerpavillon-brettspiel-familienspiel-prime-2898517": {
+      "currency": "EUR",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/prime-achtsamkeitskalender-2027-365-glucksimpulse-spruche-im-tageskalender-2898556": {
+      "currency": "EUR",
+      "lastPrice": 11.99,
+      "minPrice": 11.99,
+      "maxPrice": 11.99,
+      "medianPrice": 11.99,
+      "samples": [
+        11.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/philips-hue-dimmer-switch-v2-smarter-lichtschalter-kabellos-batteriebetrieben-szenensteuerung-prime-2898586": {
+      "currency": "EUR",
+      "lastPrice": 12.99,
+      "minPrice": 12.99,
+      "maxPrice": 12.99,
+      "medianPrice": 12.99,
+      "samples": [
+        12.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/wiha-torx-winkelschlussel-366rhz13-ergostar-36503-13-teilig-tx5-tx45-2898558": {
+      "currency": "EUR",
+      "lastPrice": 29.98,
+      "minPrice": 29.98,
+      "maxPrice": 29.98,
+      "medianPrice": 29.98,
+      "samples": [
+        29.98
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/grundstein-von-metropolis-de-fur-3823-eur-inkl-versand-bei-spiele-offensive-brettspiel-bgg-76-2898432": {
+      "currency": "EUR",
+      "lastPrice": 38.23,
+      "minPrice": 38.23,
+      "maxPrice": 38.23,
+      "medianPrice": 38.23,
+      "samples": [
+        38.23
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/nintendo-eshop-lego-dc-super-villains-fur-nintendo-switch-metacritic-75-74-jap-334eur-nor-418eur-season-pass-224eur-2858155": {
+      "currency": "EUR",
+      "lastPrice": 5.39,
+      "minPrice": 5.39,
+      "maxPrice": 5.39,
+      "medianPrice": 5.39,
+      "samples": [
+        5.39
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://mydealz.de/deals/dreame-l50-ultra-ae-saug-wischrobotor-28000-pa-beutellos-basisstation-app-steuerung-2898416": {
+      "currency": "EUR",
+      "lastPrice": 349,
+      "minPrice": 349,
+      "maxPrice": 349,
+      "medianPrice": 349,
+      "samples": [
+        349
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/pneu-velo-ville-anti-crevaison-btwin-city-5-protect-700x45-etrto-44-622-noir-renfort-1mm-reflechissant-3489325": {
+      "currency": "EUR",
+      "lastPrice": 9.99,
+      "minPrice": 9.99,
+      "maxPrice": 9.99,
+      "medianPrice": 9.99,
+      "samples": [
+        9.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/overcooked-all-you-can-eat-sur-nintendo-switch-dematerialise-3475894": {
+      "currency": "EUR",
+      "lastPrice": 9.99,
+      "minPrice": 9.99,
+      "maxPrice": 9.99,
+      "medianPrice": 9.99,
+      "samples": [
+        9.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/return-to-monkey-island-sur-nintendo-switch-dematerialise-3488520": {
+      "currency": "EUR",
+      "lastPrice": 6.99,
+      "minPrice": 6.99,
+      "maxPrice": 6.99,
+      "medianPrice": 6.99,
+      "samples": [
+        6.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/ecran-connecte-amazon-echo-show-8-ecran-tactile-hd-87-coloris-noir-ou-blanc-3489574": {
+      "currency": "EUR",
+      "lastPrice": 99.99,
+      "minPrice": 99.99,
+      "maxPrice": 99.99,
+      "medianPrice": 99.99,
+      "samples": [
+        99.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/airfryer-tefal-easy-fry-mega-ey8554e0-3488950": {
+      "currency": "EUR",
+      "lastPrice": 69.99,
+      "minPrice": 69.99,
+      "maxPrice": 69.99,
+      "medianPrice": 69.99,
+      "samples": [
+        69.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/stardew-valley-sur-pc-dematerialise-3488858": {
+      "currency": "EUR",
+      "lastPrice": 3.82,
+      "minPrice": 3.82,
+      "maxPrice": 3.82,
+      "medianPrice": 3.82,
+      "samples": [
+        3.82
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/pc-portable-acer-aspire-go-14-wuxga-core-5-120u-16-go-ram-512-go-ssd-3489014": {
+      "currency": "EUR",
+      "lastPrice": 585.39,
+      "minPrice": 585.39,
+      "maxPrice": 585.39,
+      "medianPrice": 585.39,
+      "samples": [
+        585.39
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/club-carrefour-20-eur-de-bon-dachat-par-tranche-de-50-eur-sur-les-jouets-en-hypermarche-jusqua-80-eur-de-bons-3489464": {
+      "currency": "EUR",
+      "lastPrice": 20,
+      "minPrice": 20,
+      "maxPrice": 20,
+      "medianPrice": 20,
+      "regularMax": 50,
+      "samples": [
+        20
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/gigabyte-gaming-a16-pro-dyhg5frcc4sh-3488187": {
+      "currency": "EUR",
+      "lastPrice": 417.99,
+      "minPrice": 417.99,
+      "maxPrice": 417.99,
+      "medianPrice": 417.99,
+      "samples": [
+        417.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/precommande-spyro-a-realm-beyond-ps5-3488961": {
+      "currency": "EUR",
+      "lastPrice": 49.99,
+      "minPrice": 49.99,
+      "maxPrice": 49.99,
+      "medianPrice": 49.99,
+      "samples": [
+        49.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/montre-casio-timeless-collection-mtp-m305m-1aver-phase-de-lune-3489460": {
+      "currency": "EUR",
+      "lastPrice": 69.99,
+      "minPrice": 69.99,
+      "maxPrice": 69.99,
+      "medianPrice": 69.99,
+      "samples": [
+        69.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/billet-puy-du-fou-en-promotion-billet-adulte-42eur-billet-enfant-31eur-plusieurs-dates-ex-2112-3488987": {
+      "currency": "EUR",
+      "lastPrice": 42,
+      "minPrice": 42,
+      "maxPrice": 42,
+      "medianPrice": 42,
+      "samples": [
+        42
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/dragons-dogma-dark-arisen-sur-nintendo-switch-dematerialise-3483791": {
+      "currency": "EUR",
+      "lastPrice": 5.09,
+      "minPrice": 5.09,
+      "maxPrice": 5.09,
+      "medianPrice": 5.09,
+      "samples": [
+        5.09
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/guacamelee-2-sur-nintendo-switch-dematerialise-3487816": {
+      "currency": "EUR",
+      "lastPrice": 4.99,
+      "minPrice": 4.99,
+      "maxPrice": 4.99,
+      "medianPrice": 4.99,
+      "samples": [
+        4.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/playmobil-coffret-citroen-2cv-avec-personnage-et-accessoires-40-pieces-des-5-ans-3488834": {
+      "currency": "EUR",
+      "lastPrice": 27.9,
+      "minPrice": 27.9,
+      "maxPrice": 27.9,
+      "medianPrice": 27.9,
+      "samples": [
+        27.9
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/dragon-quest-iii-hd-2d-remake-sur-nintendo-switch-et-ps5-3489517": {
+      "currency": "EUR",
+      "lastPrice": 24.99,
+      "minPrice": 24.99,
+      "maxPrice": 24.99,
+      "medianPrice": 24.99,
+      "samples": [
+        24.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/csl-sprint-5538-rx9060-3488474": {
+      "currency": "EUR",
+      "lastPrice": 906.55,
+      "minPrice": 906.55,
+      "maxPrice": 906.55,
+      "medianPrice": 906.55,
+      "samples": [
+        906.55
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/veste-softshell-pour-homme-kirkjubour-alvik-colonne-deau-de-10-000-mm-14-coloris-du-xs-au-2xl-3489433": {
+      "currency": "EUR",
+      "lastPrice": 23.4,
+      "minPrice": 23.4,
+      "maxPrice": 23.4,
+      "medianPrice": 23.4,
+      "samples": [
+        23.4
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/codes-promo/100eur-offerts-pour-toute-1ere-souscription-dune-assurance-vie-avec-un-versement-de-300eur-3469071": {
+      "currency": "EUR",
+      "lastPrice": 100,
+      "minPrice": 100,
+      "maxPrice": 100,
+      "medianPrice": 100,
+      "regularMax": 300,
+      "samples": [
+        100
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/carhartt-kit-de-voyage-3489505": {
+      "currency": "EUR",
+      "lastPrice": 23.95,
+      "minPrice": 23.95,
+      "maxPrice": 23.95,
+      "medianPrice": 23.95,
+      "samples": [
+        23.95
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/ryse-son-of-rome-sur-pc-dematerialise-steam-3488330": {
+      "currency": "EUR",
+      "lastPrice": 2.64,
+      "minPrice": 2.64,
+      "maxPrice": 2.64,
+      "medianPrice": 2.64,
+      "samples": [
+        2.64
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/lego-star-wars-u-wing-75399-3489416": {
+      "currency": "EUR",
+      "lastPrice": 40.99,
+      "minPrice": 40.99,
+      "maxPrice": 40.99,
+      "medianPrice": 40.99,
+      "samples": [
+        40.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/fast-fusion-sur-nintendo-switch-2-dematerialise-3489401": {
+      "currency": "EUR",
+      "lastPrice": 9.99,
+      "minPrice": 9.99,
+      "maxPrice": 9.99,
+      "medianPrice": 9.99,
+      "samples": [
+        9.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/broforce-sur-nintendo-switch-dematerialise-3488472": {
+      "currency": "EUR",
+      "lastPrice": 1.99,
+      "minPrice": 1.99,
+      "maxPrice": 1.99,
+      "medianPrice": 1.99,
+      "samples": [
+        1.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/creality-official-space-pi-filament-dryer-3489423": {
+      "currency": "EUR",
+      "lastPrice": 43.2,
+      "minPrice": 43.2,
+      "maxPrice": 43.2,
+      "medianPrice": 43.2,
+      "regularMax": 54,
+      "samples": [
+        43.2
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/gears-of-war-reloaded-3489512": {
+      "currency": "EUR",
+      "lastPrice": 9.99,
+      "minPrice": 9.99,
+      "maxPrice": 9.99,
+      "medianPrice": 9.99,
+      "samples": [
+        9.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://dealabs.com/bons-plans/kingdom-come-deliverance-2-ps5-3489539": {
+      "currency": "EUR",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/funko-pop-games-pokemon-growlithe-2123672": {
+      "currency": "EUR",
+      "lastPrice": 6.99,
+      "minPrice": 6.99,
+      "maxPrice": 6.99,
+      "medianPrice": 6.99,
+      "samples": [
+        6.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/tom-clancys-splinter-cell-chaos-theory-2123633": {
+      "currency": "EUR",
+      "lastPrice": 1.24,
+      "minPrice": 1.24,
+      "maxPrice": 1.24,
+      "medianPrice": 1.24,
+      "samples": [
+        1.24
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/adidas-mens-zapatilla-de-senderismo-terrex-anylander-rainrdy-2118192": {
+      "currency": "EUR",
+      "lastPrice": 49.99,
+      "minPrice": 49.99,
+      "maxPrice": 49.99,
+      "medianPrice": 49.99,
+      "samples": [
+        49.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/columbia-minx-shorty-iv-botas-de-nieve-para-mujer-totalmente-impermeable-2118932": {
+      "currency": "EUR",
+      "lastPrice": 61.99,
+      "minPrice": 61.99,
+      "maxPrice": 61.99,
+      "medianPrice": 61.99,
+      "samples": [
+        61.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/motswedi-botella-agua-500ml-libre-de-bpa-2122559": {
+      "currency": "EUR",
+      "lastPrice": 5.73,
+      "minPrice": 5.73,
+      "maxPrice": 5.73,
+      "medianPrice": 5.73,
+      "samples": [
+        5.73
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/ak-xolotl-preventa-2123709": {
+      "currency": "EUR",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/kh7-3-bayetas-multiuso-suave-microfibra-38-x-40-cm-2123707": {
+      "currency": "EUR",
+      "lastPrice": 2.65,
+      "minPrice": 2.65,
+      "maxPrice": 2.65,
+      "medianPrice": 2.65,
+      "samples": [
+        2.65
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/argador-portatil-coche-electrico-teschev-tipo-2-35-kw-16a-con-enchufe-schuko-por-5669-eur-envio-gratis-desde-espana-2123384": {
+      "currency": "EUR",
+      "lastPrice": 56.69,
+      "minPrice": 56.69,
+      "maxPrice": 56.69,
+      "medianPrice": 56.69,
+      "samples": [
+        56.69
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/canada-alberta-vuelos-directos-de-ida-y-vuelta-por-solo-266eur-mayo-junio-salidas-desde-bcn-2123705": {
+      "currency": "EUR",
+      "lastPrice": 260,
+      "minPrice": 260,
+      "maxPrice": 260,
+      "medianPrice": 260,
+      "samples": [
+        260
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/columbia-zapatillas-piel-de-senderismo-ivo-trail-mujer-2123167": {
+      "currency": "EUR",
+      "lastPrice": 39.9,
+      "minPrice": 39.9,
+      "maxPrice": 39.9,
+      "medianPrice": 39.9,
+      "samples": [
+        39.9
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/nike-sb-dunk-zapatillas-skate-marron-2123171": {
+      "currency": "EUR",
+      "lastPrice": 49.9,
+      "minPrice": 49.9,
+      "maxPrice": 49.9,
+      "medianPrice": 49.9,
+      "samples": [
+        49.9
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/farming-simulator-25-beans-alpacas-edition-formato-fisico-pales-xbox-series-x-2123177": {
+      "currency": "EUR",
+      "lastPrice": 39.95,
+      "minPrice": 39.95,
+      "maxPrice": 39.95,
+      "medianPrice": 39.95,
+      "samples": [
+        39.95
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/asmodee-unlock-kids-stories-from-the-past-juego-de-mesa-de-escape-room-familias-de-1-a-4-jugadores-20-min-por-partida-espanol-2123232": {
+      "currency": "EUR",
+      "lastPrice": 17.99,
+      "minPrice": 17.99,
+      "maxPrice": 17.99,
+      "medianPrice": 17.99,
+      "samples": [
+        17.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/krups-cafetera-de-capsulas-nescafe-dolce-gusto-piccolo-xs-kp1a35as-roja-de-15-bares-y-08-l-2123460": {
+      "currency": "EUR",
+      "lastPrice": 39,
+      "minPrice": 39,
+      "maxPrice": 39,
+      "medianPrice": 39,
+      "samples": [
+        39
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/mini-set-de-papeleria-barbie-maped-con-regla-de-15-cm-sacapuntas-goma-rotativa-y-lapiz-de-grafito-2123353": {
+      "currency": "EUR",
+      "lastPrice": 3.45,
+      "minPrice": 3.45,
+      "maxPrice": 3.45,
+      "medianPrice": 3.45,
+      "samples": [
+        3.45
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/zapatillas-new-balance-muchas-tallas-disponibles-outlet-new-balance-las-rozas-village-madrid-2123520": {
+      "currency": "EUR",
+      "lastPrice": 25.8,
+      "minPrice": 25.8,
+      "maxPrice": 25.8,
+      "medianPrice": 25.8,
+      "samples": [
+        25.8
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/luz-de-stitch-producto-oficial-lilo-stitch-lampara-coleccionable-disney-luz-de-noche-decorativa-para-mesita-de-noche-2123538": {
+      "currency": "EUR",
+      "lastPrice": 14.48,
+      "minPrice": 14.48,
+      "maxPrice": 14.48,
+      "medianPrice": 14.48,
+      "samples": [
+        14.48
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/cricut-easypress-se-305-x-253-cm-prensa-termica-para-camisetas-2123579": {
+      "currency": "EUR",
+      "lastPrice": 99.99,
+      "minPrice": 99.99,
+      "maxPrice": 99.99,
+      "medianPrice": 99.99,
+      "samples": [
+        99.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/gap-sudadera-logo-azul-marino-tallas-s-a-xxl-2123585": {
+      "currency": "EUR",
+      "lastPrice": 13.99,
+      "minPrice": 13.99,
+      "maxPrice": 13.99,
+      "medianPrice": 13.99,
+      "samples": [
+        13.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/set-mr-wonderful-libreta-a5-monedero-boli-borrable-panda-2123587": {
+      "currency": "EUR",
+      "lastPrice": 9.98,
+      "minPrice": 9.98,
+      "maxPrice": 9.98,
+      "medianPrice": 9.98,
+      "samples": [
+        9.98
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/atomfall-al-80-2123593": {
+      "currency": "EUR",
+      "lastPrice": 9.99,
+      "minPrice": 9.99,
+      "maxPrice": 9.99,
+      "medianPrice": 9.99,
+      "samples": [
+        9.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/dragon-quest-xi-s-ecos-de-un-pasado-perdido-edicion-definitiva-2123658": {
+      "currency": "EUR",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/flower-by-kenzo-ikebana-edp-40-ml-2123674": {
+      "currency": "EUR",
+      "lastPrice": 19.99,
+      "minPrice": 19.99,
+      "maxPrice": 19.99,
+      "medianPrice": 19.99,
+      "samples": [
+        19.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/nintendo-eshop-la-tierra-media-sombras-de-mordor-game-of-the-year-edition-switch-2-por-499eur-75-2123693": {
+      "currency": "EUR",
+      "lastPrice": 4.99,
+      "minPrice": 4.99,
+      "maxPrice": 4.99,
+      "medianPrice": 4.99,
+      "samples": [
+        4.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/breville-barista-max-vcf152x-2119045": {
+      "currency": "EUR",
+      "lastPrice": 219,
+      "minPrice": 219,
+      "maxPrice": 219,
+      "medianPrice": 219,
+      "samples": [
+        219
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/tcl-60-ultra-5g-smartphone-negro-72-fhd-120hz-nxtpaper-40-12-gb-512-gb-2123675": {
+      "currency": "EUR",
+      "lastPrice": 349,
+      "minPrice": 349,
+      "maxPrice": 349,
+      "medianPrice": 349,
+      "samples": [
+        349
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/godzilla-destroy-all-monsters-melee-remastered-ps5-2123441": {
+      "currency": "EUR",
+      "lastPrice": 24.99,
+      "minPrice": 24.99,
+      "maxPrice": 24.99,
+      "medianPrice": 24.99,
+      "samples": [
+        24.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/reloj-citizen-eco-drive-cronografo-ca4590-81x-41-mm-10-atm-2122947": {
+      "currency": "EUR",
+      "lastPrice": 179.83,
+      "minPrice": 179.83,
+      "maxPrice": 179.83,
+      "medianPrice": 179.83,
+      "samples": [
+        179.83
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/chaqueta-de-esqui-para-hombre-kilpi-killyan-m-impermeable-10000-mm-2115431": {
+      "currency": "EUR",
+      "lastPrice": 78.9,
+      "minPrice": 78.9,
+      "maxPrice": 78.9,
+      "medianPrice": 78.9,
+      "samples": [
+        78.9
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://chollometro.com/ofertas/chaqueta-3-en-1-impermeable-y-termica-jack-wolfskin-romberg-texapore-core-primaloft-tallas-s-m-y-xxl-2121121": {
+      "currency": "EUR",
+      "lastPrice": 99.99,
+      "minPrice": 99.99,
+      "maxPrice": 99.99,
+      "medianPrice": 99.99,
+      "samples": [
+        99.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/tommy-hilfiger-wintersale-30-korting-433025": {
+      "currency": "EUR",
+      "lastPrice": 12.53,
+      "minPrice": 12.53,
+      "maxPrice": 12.53,
+      "medianPrice": 12.53,
+      "samples": [
+        12.53
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/anti-diefstal-staalkabelslot-eur1-prijsfout-433026": {
+      "currency": "EUR",
+      "lastPrice": 1,
+      "minPrice": 1,
+      "maxPrice": 1,
+      "medianPrice": 1,
+      "samples": [
+        1
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/xgimi-elfin-flip-plus-google-tv-432977": {
+      "currency": "EUR",
+      "lastPrice": 288,
+      "minPrice": 288,
+      "maxPrice": 288,
+      "medianPrice": 288,
+      "samples": [
+        288
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/kortingscode/eur10-korting-bij-een-min-besteding-van-eur50-bij-yorcom-433002": {
+      "currency": "EUR",
+      "lastPrice": 10,
+      "minPrice": 10,
+      "maxPrice": 10,
+      "medianPrice": 10,
+      "regularMax": 50,
+      "samples": [
+        10
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/sonos-ace-zwart-duopack-ook-wit-en-zwartwit-beschikbaar-433013": {
+      "currency": "EUR",
+      "lastPrice": 299,
+      "minPrice": 299,
+      "maxPrice": 299,
+      "medianPrice": 299,
+      "samples": [
+        299
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/tony-hawks-pro-skater-34-ps5-433003": {
+      "currency": "EUR",
+      "lastPrice": 18.49,
+      "minPrice": 18.49,
+      "maxPrice": 18.49,
+      "medianPrice": 18.49,
+      "samples": [
+        18.49
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://nl.pepper.com/aanbiedingen/jonr-t5-pro-robotstofzuiger-met-dweilfunctie-432827": {
+      "currency": "EUR",
+      "lastPrice": 134.99,
+      "minPrice": 134.99,
+      "maxPrice": 134.99,
+      "medianPrice": 134.99,
+      "samples": [
+        134.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://ozbargain.com.au/node/989694": {
+      "currency": "USD",
+      "lastPrice": 29.98,
+      "minPrice": 29.98,
+      "maxPrice": 29.98,
+      "medianPrice": 29.98,
+      "samples": [
+        29.98
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443775&t=2837355": {
+      "currency": "USD",
+      "lastPrice": 1999.99,
+      "minPrice": 1999.99,
+      "maxPrice": 1999.99,
+      "medianPrice": 1999.99,
+      "samples": [
+        1999.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443721&t=2837350": {
+      "currency": "USD",
+      "lastPrice": 25.95,
+      "minPrice": 25.95,
+      "maxPrice": 25.95,
+      "medianPrice": 25.95,
+      "samples": [
+        25.95
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443696&t=2837349": {
+      "currency": "USD",
+      "lastPrice": 179.99,
+      "minPrice": 179.99,
+      "maxPrice": 179.99,
+      "medianPrice": 179.99,
+      "samples": [
+        179.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443687&t=2837348": {
+      "currency": "USD",
+      "lastPrice": 10,
+      "minPrice": 10,
+      "maxPrice": 10,
+      "medianPrice": 10,
+      "regularMax": 50,
+      "samples": [
+        10
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443660&t=2837346": {
+      "currency": "USD",
+      "lastPrice": 25,
+      "minPrice": 25,
+      "maxPrice": 25,
+      "medianPrice": 25,
+      "regularMax": 100,
+      "samples": [
+        25
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443554&t=2837342": {
+      "currency": "USD",
+      "lastPrice": 155,
+      "minPrice": 155,
+      "maxPrice": 155,
+      "medianPrice": 155,
+      "samples": [
+        155
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443529&t=2837340": {
+      "currency": "USD",
+      "lastPrice": 99.99,
+      "minPrice": 99.99,
+      "maxPrice": 99.99,
+      "medianPrice": 99.99,
+      "samples": [
+        99.99
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443518&t=2837339": {
+      "currency": "USD",
+      "lastPrice": 264,
+      "minPrice": 264,
+      "maxPrice": 264,
+      "medianPrice": 264,
+      "samples": [
+        264
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443512&t=2837338": {
+      "currency": "USD",
+      "lastPrice": 7.47,
+      "minPrice": 7.47,
+      "maxPrice": 7.47,
+      "medianPrice": 7.47,
+      "regularMax": 11,
+      "samples": [
+        7.47
+      ],
+      "lastSeenAt": 1797714416254
+    },
+    "https://forums.redflagdeals.com/viewtopic.php?p=41443508&t=2837337": {
+      "currency": "USD",
+      "lastPrice": 20,
+      "minPrice": 20,
+      "maxPrice": 20,
+      "medianPrice": 20,
+      "regularMax": 25,
+      "samples": [
+        20
+      ],
+      "lastSeenAt": 1797714416254
+    },
     "https://townteam.com/products/5638979761": {
       "currency": "EGP",
       "lastPrice": 439,
@@ -23,7 +1874,8 @@
         439,
         439
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638920265": {
       "currency": "EGP",
@@ -46,7 +1898,8 @@
         499,
         499
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://elarabygroup.com/karcher-pail-can-vacuum-cleaner-1800-watt-black-dvac-1800": {
       "currency": "EGP",
@@ -62,7 +1915,8 @@
         7500,
         7500
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://elarabygroup.com/karcher-handheld-vacuum-cleaner-70-watt-2x1-white-cvh-2": {
       "currency": "EGP",
@@ -78,7 +1932,8 @@
         4500,
         4500
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/ddm24006324-029": {
       "currency": "EGP",
@@ -94,7 +1949,8 @@
         2000,
         2000
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/drm70002755-032": {
       "currency": "EGP",
@@ -110,7 +1966,8 @@
         2000,
         2000
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/ddm70006148-004": {
       "currency": "EGP",
@@ -126,7 +1983,8 @@
         2000,
         2000
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638023208": {
       "currency": "EGP",
@@ -142,7 +2000,8 @@
         329,
         329
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638257986": {
       "currency": "EGP",
@@ -158,7 +2017,8 @@
         799,
         799
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638986927": {
       "currency": "EGP",
@@ -181,7 +2041,8 @@
         319,
         319
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://gourmetegypt.com/lindt-advent-calendar": {
       "currency": "EGP",
@@ -196,7 +2057,8 @@
         338,
         338
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://gourmetegypt.com/lindt-advent-calendar-teddy-winter-wonderland": {
       "currency": "EGP",
@@ -211,7 +2073,8 @@
         415,
         415
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://gourmetegypt.com/lindt-lindor-assorted-mini-calendar": {
       "currency": "EGP",
@@ -226,7 +2089,8 @@
         360,
         360
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638977127": {
       "currency": "EGP",
@@ -241,7 +2105,8 @@
         379,
         379
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638731396": {
       "currency": "EGP",
@@ -256,7 +2121,8 @@
         499,
         499
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638984025": {
       "currency": "EGP",
@@ -271,7 +2137,8 @@
         299,
         299
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/wifi-obd2": {
       "currency": "EGP",
@@ -294,7 +2161,8 @@
         380,
         380
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/2wd-smart-robot-car-starter-kit": {
       "currency": "EGP",
@@ -317,7 +2185,8 @@
         965,
         965
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/esp-wroom-o2": {
       "currency": "EGP",
@@ -340,7 +2209,8 @@
         200,
         200
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/fnirsi-gc02-geiger-counter-nuclear-radiation-detector": {
       "currency": "EGP",
@@ -363,7 +2233,8 @@
         3300,
         3300
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/bigtreetech-two-trees-tft35-v3-1-display-two-working-modes": {
       "currency": "EGP",
@@ -386,7 +2257,8 @@
         1800,
         1800
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/mks-base-v1-6-control-board-for-3d-printer-and-cnc": {
       "currency": "EGP",
@@ -409,7 +2281,8 @@
         1600,
         1600
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/bigtreetech-zsyong-2in1": {
       "currency": "EGP",
@@ -432,7 +2305,8 @@
         1300,
         1300
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/bigtreetech-mini12864-v2-0-2-4-inch-lcd-screen": {
       "currency": "EGP",
@@ -455,7 +2329,8 @@
         1100,
         1100
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/rfid-usb-reader-125khz-r20xd-usb": {
       "currency": "EGP",
@@ -478,7 +2353,8 @@
         320,
         320
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/dot-matrix-8x8-rgb-led-display-module": {
       "currency": "EGP",
@@ -501,7 +2377,8 @@
         600,
         600
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/200pcs-zener-diode-kit-box-1n4728": {
       "currency": "EGP",
@@ -524,7 +2401,8 @@
         175,
         175
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/am2305-temperature-and-humidity-sensor": {
       "currency": "EGP",
@@ -547,7 +2425,8 @@
         750,
         750
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/gas-soldering-iron-mt-100": {
       "currency": "EGP",
@@ -570,7 +2449,8 @@
         350,
         350
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://free-electronic.com/product/dc-motor-smart-car-self-balancing-kits-12v": {
       "currency": "EGP",
@@ -593,7 +2473,8 @@
         600,
         600
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638978111": {
       "currency": "EGP",
@@ -612,7 +2493,8 @@
         339,
         339
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5638978343": {
       "currency": "EGP",
@@ -631,7 +2513,8 @@
         359,
         359
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/ddw70009314-033": {
       "currency": "EGP",
@@ -654,7 +2537,8 @@
         750,
         750
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/drw90004524-038": {
       "currency": "EGP",
@@ -677,7 +2561,8 @@
         150,
         150
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/ddm28006024-720": {
       "currency": "EGP",
@@ -692,7 +2577,8 @@
         950,
         950
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dalydress.com/products/ddm37005729-3034": {
       "currency": "EGP",
@@ -706,7 +2592,8 @@
         750,
         750
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://gourmetegypt.com/washed-batavia-leaves-faddan": {
       "currency": "EGP",
@@ -729,7 +2616,8 @@
         72,
         72
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5639041190": {
       "currency": "EGP",
@@ -747,7 +2635,8 @@
         369,
         369
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://tentree.com/products/sasquatch-peak-hat-meteorite-black-hockey": {
       "currency": "USD",
@@ -760,7 +2649,8 @@
         31.5,
         31.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/007-first-light-standard-edition-xbox-series-x-432973": {
       "currency": "EUR",
@@ -772,7 +2662,8 @@
         25,
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/kerstfiguur-met-infinity-ledverlichting-diverse-varianten-action-432963": {
       "currency": "EUR",
@@ -784,7 +2675,8 @@
         2.99,
         2.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/inkbird-ibs-th3-wifi-thermometer-en-hygrometer-binnenthermometer-met-app-at-amazon-nl-432904": {
       "currency": "EUR",
@@ -796,7 +2688,8 @@
         20.99,
         20.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/bk-vivid-koekenpannenset-24-28-cm-pfas-vrij-geschikt-voor-inductie-432959": {
       "currency": "EUR",
@@ -808,7 +2701,8 @@
         12.95,
         12.95
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989620": {
       "currency": "USD",
@@ -821,7 +2715,8 @@
         0.46,
         0.46
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989617": {
       "currency": "USD",
@@ -834,7 +2729,8 @@
         10,
         10
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989616": {
       "currency": "USD",
@@ -847,7 +2743,8 @@
         265,
         265
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989615": {
       "currency": "USD",
@@ -859,7 +2756,8 @@
         2,
         2
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989614": {
       "currency": "USD",
@@ -871,7 +2769,8 @@
         70.99,
         70.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989613": {
       "currency": "USD",
@@ -884,7 +2783,8 @@
         69.99,
         69.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss": {
       "currency": "USD",
@@ -897,7 +2797,8 @@
         769,
         769
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss": {
       "currency": "USD",
@@ -910,7 +2811,8 @@
         10,
         10
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Lowes-Holiday-Top-Sellers-Up-to-57-off-free-shipping-w-25/22516320.html?iref=rss": {
       "currency": "USD",
@@ -922,7 +2824,8 @@
         25,
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Lowes-Power-Tools-Accessories-Sale-Up-to-58-off-free-shipping-w-25/22516305.html?iref=rss": {
       "currency": "USD",
@@ -934,7 +2837,8 @@
         25,
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss": {
       "currency": "USD",
@@ -949,7 +2853,8 @@
         110,
         110
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Rechargeable-LED-Flashlight-for-10-free-shipping-w-Prime/22501043.html?iref=rss": {
       "currency": "USD",
@@ -961,7 +2866,8 @@
         10,
         10
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss": {
       "currency": "USD",
@@ -973,7 +2879,8 @@
         355,
         355
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/Tineco/Tineco-Floor-ONE-Stretch-S6-Cordless-Wet-Dry-Vacuum-Cleaner/557326.html?iref=rss": {
       "currency": "USD",
@@ -985,7 +2892,8 @@
         265,
         265
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees": {
       "currency": "USD",
@@ -997,7 +2905,8 @@
         100,
         100
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://townteam.com/products/5639015677": {
       "currency": "EGP",
@@ -1019,7 +2928,8 @@
         329,
         329
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22500578.html?iref=rss": {
       "currency": "USD",
@@ -1032,7 +2942,8 @@
         31,
         31
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Finish-Strong-Jordan-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497492.html?iref=rss": {
       "currency": "USD",
@@ -1044,7 +2955,8 @@
         50,
         50
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20554665-try-me-yucatan-sunshine-habanero-pepper-sauce-5-fl-oz-pack-of-1-3-14-free-s-h-w-prime-or-35": {
       "currency": "USD",
@@ -1056,7 +2968,8 @@
       "samples": [
         3.15
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20549556-4-pack-3-oz-blue-buffalo-tastefuls-chicken-pate-wet-cat-food-2-08-w-s-s": {
       "currency": "USD",
@@ -1067,7 +2980,8 @@
       "samples": [
         2.1
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20536464-prime-dbsono-g901-hybrid-anc-over-ear-headphones-w-90h-playtime-bluetooth-5-4-various-15-99-free-shipping": {
       "currency": "USD",
@@ -1078,7 +2992,8 @@
       "samples": [
         16
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20549787-42-xbox-wireless-controller-black-or-white": {
       "currency": "USD",
@@ -1089,7 +3004,8 @@
       "samples": [
         42
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20547201-35mm-tissot-prx-35-swiss-quartz-red-dial-watch-w-stainless-steel-case-strap-234-free-s-h": {
       "currency": "USD",
@@ -1100,7 +3016,8 @@
       "samples": [
         234
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20546937-adidas-men-s-workout-essentials-feelready-shorts-khaki-six-9-8": {
       "currency": "USD",
@@ -1111,7 +3028,8 @@
       "samples": [
         9.8
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20556651-rtic-outdoors-stainless-steel-insulated-tumbler-20-oz-4-99-30-oz-5-99-3-colors-available": {
       "currency": "USD",
@@ -1123,7 +3041,8 @@
       "samples": [
         5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20530380-cincom-6-zone-air-compression-leg-massager-recovery-system-various-sizes-118-free-s-h": {
       "currency": "USD",
@@ -1134,7 +3053,8 @@
       "samples": [
         118
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20531919-12-pk-12-oz-pepsi-cola-wild-cherry-cream-soda-4-65-w-s-s-free-shipping-w-prime-or-on-35": {
       "currency": "USD",
@@ -1146,7 +3066,8 @@
       "samples": [
         4.65
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20544381-lg-partner-store-65-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-809": {
       "currency": "USD",
@@ -1157,7 +3078,8 @@
       "samples": [
         809
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20553774-there-will-be-blood-blu-ray-8-15-amazon-com": {
       "currency": "USD",
@@ -1168,7 +3090,8 @@
       "samples": [
         8.15
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20520024-spyder-80-piece-1-4-mach-blue-impact-driver-bit-set-19-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35": {
       "currency": "USD",
@@ -1180,7 +3103,8 @@
       "samples": [
         20
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20555454-ghost-of-yotei-playstation-5-physical-34-99": {
       "currency": "USD",
@@ -1192,7 +3116,8 @@
       "samples": [
         35
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20556414-xbox-series-x-s-playanywhere-digital-games-hogwarts-legacy-deluxe-edition-8-more": {
       "currency": "USD",
@@ -1203,7 +3128,8 @@
       "samples": [
         8
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://slickdeals.net/f/20559081-50-starbucks-egift-card-or-singing-egift-card-digital-delivery-42-50": {
       "currency": "USD",
@@ -1214,7 +3140,8 @@
       "samples": [
         50
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss": {
       "currency": "USD",
@@ -1225,7 +3152,8 @@
       "samples": [
         1025
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Kohls-Holiday-Blitz-Stocking-Stuffers-for-All-under-10-extra-25-off-most-items-free-shipping/22519631.html?iref=rss": {
       "currency": "USD",
@@ -1236,7 +3164,8 @@
       "samples": [
         10
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Afun-Heavy-Duty-Cotton-Canvas-Chef-Apron-for-13-free-shipping-w-Prime/22501022.html?iref=rss": {
       "currency": "USD",
@@ -1247,7 +3176,8 @@
       "samples": [
         13
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Dell-DC15250-Core-i5-15-6-Touch-Laptop-for-449-free-shipping/22438148.html?iref=rss": {
       "currency": "USD",
@@ -1258,7 +3188,8 @@
       "samples": [
         449
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Walmart-Clearance-Sale-Up-to-88-off-free-shipping-w-35/22519613.html?iref=rss": {
       "currency": "USD",
@@ -1269,7 +3200,8 @@
       "samples": [
         35
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Best-Buy-Last-Minute-Cell-Phone-Deals-Up-to-1-200-off-free-shipping/22519612.html?iref=rss": {
       "currency": "USD",
@@ -1280,7 +3212,8 @@
       "samples": [
         1200
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Eridanus-Tucson-1-Piece-Toilet-w-Heated-Seat-Bidet-for-350-free-shipping/22519611.html?iref=rss": {
       "currency": "USD",
@@ -1291,7 +3224,8 @@
       "samples": [
         350
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Premiere-Live-Sale-on-eBay-Live-for-Deals-from-1/22519360.html?iref=rss": {
       "currency": "USD",
@@ -1302,7 +3236,8 @@
       "samples": [
         1
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/YETI-Tundra-45-Hard-Cooler-for-211-free-shipping/22519594.html?iref=rss": {
       "currency": "USD",
@@ -1313,7 +3248,8 @@
       "samples": [
         211
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss": {
       "currency": "USD",
@@ -1324,7 +3260,8 @@
       "samples": [
         100
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Ozark-Trail-Womens-Asymmetrical-Zip-Rain-Jacket-for-14-free-shipping-w-35/22519578.html?iref=rss": {
       "currency": "USD",
@@ -1336,7 +3273,8 @@
       "samples": [
         14
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Elmers-Eclipse-Slime-Kit-w-Glue-Activators-for-11-free-shipping-w-Prime/22519561.html?iref=rss": {
       "currency": "USD",
@@ -1347,7 +3285,8 @@
       "samples": [
         11
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Silent-Hill-Townfall-Day-One-Edition-for-Play-Station-5-for-23-free-shipping-w-Prime/22519560.html?iref=rss": {
       "currency": "USD",
@@ -1358,7 +3297,8 @@
       "samples": [
         23
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/The-North-Face-Vault-Everyday-Laptop-Backpack-for-40-free-shipping/22516074.html?iref=rss": {
       "currency": "USD",
@@ -1369,7 +3309,8 @@
       "samples": [
         40
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/New-Balance-Mens-2002-R-Shoes-for-58-free-shipping/22519559.html?iref=rss": {
       "currency": "USD",
@@ -1380,7 +3321,8 @@
       "samples": [
         58
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss": {
       "currency": "USD",
@@ -1391,7 +3333,8 @@
       "samples": [
         18
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/LEGO-Holiday-Deals-at-Walmart-Up-to-66-off-free-shipping-w-35/22519362.html?iref=rss": {
       "currency": "USD",
@@ -1402,7 +3345,8 @@
       "samples": [
         35
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Mens-Burrow-Slippers-for-31-free-shipping-w-50/22519537.html?iref=rss": {
       "currency": "USD",
@@ -1414,7 +3358,8 @@
       "samples": [
         31
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss": {
       "currency": "USD",
@@ -1426,7 +3371,8 @@
       "samples": [
         524
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22519524.html?iref=rss": {
       "currency": "USD",
@@ -1438,7 +3384,8 @@
       "samples": [
         17
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Hurricane-Glass-Candle-Holders-10-Pack-for-27-free-shipping/22519523.html?iref=rss": {
       "currency": "USD",
@@ -1449,7 +3396,8 @@
       "samples": [
         27
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Air-Max-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22500703.html?iref=rss": {
       "currency": "USD",
@@ -1460,7 +3408,8 @@
       "samples": [
         50
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Mens-Slides-for-From-13-ending-today-free-shipping-w-50/22497508.html?iref=rss": {
       "currency": "USD",
@@ -1471,7 +3420,8 @@
       "samples": [
         50
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Nike-Finish-Strong-Mens-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497459.html?iref=rss": {
       "currency": "USD",
@@ -1482,7 +3432,8 @@
       "samples": [
         50
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Lowes-Bathroom-Deals-Up-to-45-off-free-shipping-w-25/22505555.html?iref=rss": {
       "currency": "USD",
@@ -1493,7 +3444,8 @@
       "samples": [
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/We-Share-Health-Non-Profit-Healthcare-Membership-Up-to-60-off-extra-149-off/22519379.html?iref=rss": {
       "currency": "USD",
@@ -1504,7 +3456,8 @@
       "samples": [
         149
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Project-Source-12-V-Cordless-Tool-Deals-at-Lowes-Up-to-60-off-free-shipping-w-25/22519490.html?iref=rss": {
       "currency": "USD",
@@ -1515,7 +3468,8 @@
       "samples": [
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealnews.com/Lowes-Daily-Deals-Deals-on-toilets-Bosch-tools-tool-storage-more-free-shipping-w-25/22519474.html?iref=rss": {
       "currency": "USD",
@@ -1526,7 +3480,8 @@
       "samples": [
         25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/deaths-door-nintendo-switch-5069375": {
       "currency": "GBP",
@@ -1537,7 +3492,8 @@
       "samples": [
         2.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/star-wars-zero-company-ps-plus-discount-5068232": {
       "currency": "GBP",
@@ -1548,7 +3504,8 @@
       "samples": [
         33.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/hp-omen-315-4k-3840x2160-qd-oled-240hz-003ms-nvidia-g-sync-height-adjustable-usb-c-hdmi-gaming-monitor-via-blc-5069372": {
       "currency": "GBP",
@@ -1559,7 +3516,8 @@
       "samples": [
         449.1
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/70mai-dash-cam-a410-neo-25k-front-1080p-rear-hdr-night-vision-gps-24h-parking-at-70mai-overseas-store-5065719": {
       "currency": "GBP",
@@ -1570,7 +3528,8 @@
       "samples": [
         48.19
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/xiaomi-smart-camera-c401-4mp-25k-360-view-ai-human-detection-night-vision-dual-band-wi-fi-6-smart-security-with-25k-clarity-5063903": {
       "currency": "GBP",
@@ -1581,7 +3540,8 @@
       "samples": [
         25.56
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/parkside-adjustable-wrench-or-water-pump-pliers-set-in-pouch-lidl-plus-price-20-26-dec-at-lidl-5069398": {
       "currency": "GBP",
@@ -1592,7 +3552,8 @@
       "samples": [
         7.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/payday-2-pc-down-to-ps079-on-steam-90-off-until-4-january-5069112": {
       "currency": "GBP",
@@ -1604,7 +3565,8 @@
       "samples": [
         0.79
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/lego-star-wars-gingerbread-at-at-675421-5069454": {
       "currency": "GBP",
@@ -1615,7 +3577,8 @@
       "samples": [
         17.96
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/hotline-miami-collection-nintendo-switch-5069379": {
       "currency": "GBP",
@@ -1626,7 +3589,8 @@
       "samples": [
         3.25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/return-to-monkey-island-nintendo-switch-5069389": {
       "currency": "GBP",
@@ -1637,7 +3601,8 @@
       "samples": [
         5.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/leeds-united-kids-shirt-2025-26-5069300": {
       "currency": "GBP",
@@ -1648,7 +3613,8 @@
       "samples": [
         13.75
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/bg-electrical-single-wall-light-switch-2-way-raised-and-slim-profile-round-edges-nexus-metal-polished-chrome-5069368": {
       "currency": "GBP",
@@ -1659,7 +3625,8 @@
       "samples": [
         2.4
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/jack-jones-mens-jjedylan-clean-faux-suede-jacket-noos-faux-leather-jacket-size-xl-5069352": {
       "currency": "GBP",
@@ -1670,7 +3637,8 @@
       "samples": [
         10.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/ferrero-rocher-milk-chocolate-hazelnut-pralines-gift-box-24-pieces-300g-nectar-price-5069410": {
       "currency": "GBP",
@@ -1681,7 +3649,8 @@
       "samples": [
         6.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/4-x-yankee-candle-signature-large-jar-candles-67-scents-checkout-price-with-code-5068532": {
       "currency": "GBP",
@@ -1692,7 +3661,8 @@
       "samples": [
         47.25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/masterplug-double-13a-switched-sockets-with-usb-a-2x-usb-c-pack-of-2-in-store-5068460": {
       "currency": "GBP",
@@ -1703,7 +3673,8 @@
       "samples": [
         14.38
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/call-of-juarez-gunslinger-xbox-xsone-pegi-18-5069425": {
       "currency": "GBP",
@@ -1714,7 +3685,8 @@
       "samples": [
         0.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/by-amazon-tomato-ketchup-500ml-ps086ss-5069345": {
       "currency": "GBP",
@@ -1725,7 +3697,8 @@
       "samples": [
         0.91
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/tales-of-monkey-island-complete-pack-pc-key-wvode-5068033": {
       "currency": "GBP",
@@ -1736,7 +3709,8 @@
       "samples": [
         1.04
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/diary-of-a-wimpy-kid-x12-book-boxset-jeff-kinney-9-years-5067795": {
       "currency": "GBP",
@@ -1747,7 +3721,8 @@
       "samples": [
         15.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/regular-fit-crew-neck-t-shirts-10-pack-size-m-5069353": {
       "currency": "GBP",
@@ -1758,7 +3733,8 @@
       "samples": [
         20
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/pc-hogwarts-legacy-5068034": {
       "currency": "GBP",
@@ -1769,7 +3745,8 @@
       "samples": [
         4.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/pcsteam-terminator-2d-no-fate-windows-macos-steamos-linux-steam-deck-verified-5068812": {
       "currency": "GBP",
@@ -1780,7 +3757,8 @@
       "samples": [
         16.24
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/cooler-master-mwe-gold-1250-v2-atx-31-5069412": {
       "currency": "GBP",
@@ -1791,7 +3769,8 @@
       "samples": [
         58.64
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/amazon-essentials-mens-cotton-short-sleeve-crewneck-t-shirt-pack-of-2-5069150": {
       "currency": "GBP",
@@ -1802,7 +3781,8 @@
       "samples": [
         6.4
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/2-x-sonos-era-100-sl-black-or-white-5069324": {
       "currency": "GBP",
@@ -1813,7 +3793,8 @@
       "samples": [
         238
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/argos-home-father-and-child-floor-lamp-black-or-white-free-cc-5068970": {
       "currency": "GBP",
@@ -1824,7 +3805,8 @@
       "samples": [
         11
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/nintendo-gameboy-heat-changing-coffee-mug-5067903": {
       "currency": "GBP",
@@ -1835,7 +3817,8 @@
       "samples": [
         7.69
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://hotukdeals.com/deals/kill-bill-volume-1-4k-uhd-blu-ray-5069299": {
       "currency": "GBP",
@@ -1846,7 +3829,8 @@
       "samples": [
         7.48
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/painkiller-steam-complete-edition-2841994": {
       "currency": "EUR",
@@ -1857,7 +3841,8 @@
       "samples": [
         6.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/technics-sl-40cbt-direktantrieb-plattenspieler-mit-bluetooth-phono-vorverstarker-und-audio-technica-tonabnehmer-2898357": {
       "currency": "EUR",
@@ -1868,7 +3853,8 @@
       "samples": [
         666
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/bosch-ixo-8-akkuschrauber-inkl-bitsatz-winkel-exzentervorsatz-und-box-prime-2898374": {
       "currency": "EUR",
@@ -1879,7 +3865,8 @@
       "samples": [
         44.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/gog-chorus-weltraum-shooter-mit-drift-fahigkeiten-action-adventure-deutscher-videospielpreis-2876990": {
       "currency": "EUR",
@@ -1890,7 +3877,8 @@
       "samples": [
         2.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/amazon-prime-einhell-power-x-change-ge-ct-18-li-solo-akku-rasentrimmer-18-v-24-cm-schnittbreite-inkl-20-kunststoffmesser-2898469": {
       "currency": "EUR",
@@ -1901,7 +3889,8 @@
       "samples": [
         35.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/ninja-double-stack-xl-sl451eu-heissluftfritteuse-95-l-mit-bratenthermometer-fur-12749-eur-2898468": {
       "currency": "EUR",
@@ -1912,7 +3901,8 @@
       "samples": [
         127.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/cecotec-bolero-dresscode-8500-inverter-8-kg-waschmaschine-fur-26490-eur-bei-amazon-2890321": {
       "currency": "EUR",
@@ -1923,7 +3913,8 @@
       "samples": [
         264.9
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/ninja-luxe-cafe-pro-es701eu-3-in-1-siebtragermaschine-mit-mahlwerk-2898471": {
       "currency": "EUR",
@@ -1934,7 +3925,8 @@
       "samples": [
         467.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/lokal-kaufland-lego-star-wars-adventskalender-75456-2898507": {
       "currency": "EUR",
@@ -1945,7 +3937,8 @@
       "samples": [
         0.01
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/hameln-museum-am-21-januar-gratis-statt-6-eur-ein-tag-im-leisthaus-mit-kostumfiguren-und-vortrag-2898144": {
       "currency": "EUR",
@@ -1956,7 +3949,8 @@
       "samples": [
         6
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/lidl-plus-5eur-filial-gutschein-ab-10eur-einkaufswert-wahrscheinlich-personalisiert-2866133": {
       "currency": "EUR",
@@ -1968,7 +3962,8 @@
       "samples": [
         5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/amazon-einhell-akku-pcx-18v-2x-40-ah-2862516": {
       "currency": "EUR",
@@ -1979,7 +3974,8 @@
       "samples": [
         49.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/apple-pencil-usb-c-prime-2898324": {
       "currency": "EUR",
@@ -1990,7 +3986,8 @@
       "samples": [
         61.19
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/haven-deluxe-editon-via-eshop-suche-nintendo-switch-metacritic-78-73-at-nintendo-eshop-2866927": {
       "currency": "EUR",
@@ -2001,7 +3998,8 @@
       "samples": [
         8.09
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/a-200-amg-line-3x-verfugbar-neuwagen-ohne-tageszulassung-bei-mercedes-luxemburg-2898431": {
       "currency": "EUR",
@@ -2012,7 +4010,8 @@
       "samples": [
         31752.66
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/citizen-eco-drive-aw1571-76x-sportuhr-mit-solarbetrieb-100m-wasserdicht-mineralglas-schraubboden-2898465": {
       "currency": "EUR",
@@ -2024,7 +4023,8 @@
       "samples": [
         104.72
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/om-system-cashback-bis-zu-600eur-zuruck-auf-om-1-mark-ii-om-3-om-5-mark-ii-und-17-mzuiko-objektive-zb-om-1-mark-ii-eff-189599eur-2898226": {
       "currency": "EUR",
@@ -2036,7 +4036,8 @@
       "samples": [
         600
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/simba-disney-minnie-mouse-pluschtier-25-cm-im-pinken-kleid-amazon-prime-2898441": {
       "currency": "EUR",
@@ -2047,7 +4048,8 @@
       "samples": [
         9.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/bnesim-travel-esim-30-rabatt-auf-alles-auch-fur-bestandskunden-turkei-agypten-marokko-thailand-usw-2894598": {
       "currency": "EUR",
@@ -2058,7 +4060,8 @@
       "samples": [
         4.19
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/amazon-royal-gourmet-gas-pizzaofen-kompakt-pizzagrill-inkl-o-30-cm-pizzastein-4-kw-gasofen-mit-gasschlauch-regler-2898211": {
       "currency": "EUR",
@@ -2069,7 +4072,8 @@
       "samples": [
         100.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/einhell-akku-multischleifer-te-os-18150-li-solo-power-x-change-prime-2862895": {
       "currency": "EUR",
@@ -2081,7 +4085,8 @@
       "samples": [
         26.09
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/prime-brennenstuhl-ecolor-steckdosenleiste-4-fach-2x-usb-c-mehrfachsteckdose-schalter-15m-zweipolig-schwarz-2898461": {
       "currency": "EUR",
@@ -2092,7 +4097,8 @@
       "samples": [
         11.69
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/skiurlaub-mit-thermeneintritt-3-nachte-zu-funft-inkl-skipass-eintritt-in-die-32000m2-alpentherme-gastein-ab-299eur-pp-2890755": {
       "currency": "EUR",
@@ -2103,7 +4109,8 @@
       "samples": [
         1.495
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/kaufland-youcook-fertiggerichte-3-gerichte-2898470": {
       "currency": "EUR",
@@ -2114,7 +4121,8 @@
       "samples": [
         9
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/50-rabatt-auf-lindt-milka-weihnachtssusswaren-bei-metro-zb-lindt-1-kg-weihnachtsmann-2898473": {
       "currency": "EUR",
@@ -2125,7 +4133,8 @@
       "samples": [
         20
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/casio-g-shock-classic-herren-armbanduhr-gmc-2500d-1a2er-silberblau-2898450": {
       "currency": "EUR",
@@ -2136,7 +4145,8 @@
       "samples": [
         239.25
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://mydealz.de/deals/revell-00962-118-iron-maiden-spitfire-mkii-aces-high-brick-system-klemmbausteine-2813x-62-cm-flugelbreite-at-ideespielduo-shop-2898156": {
       "currency": "EUR",
@@ -2147,7 +4157,8 @@
       "samples": [
         115.98
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/final-fantasy-xvi-sur-ps5-3489259": {
       "currency": "EUR",
@@ -2158,7 +4169,8 @@
       "samples": [
         19.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/divinity-original-sin-the-source-saga-3488688": {
       "currency": "EUR",
@@ -2169,7 +4181,8 @@
       "samples": [
         10.66
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/precommande-centauri-carbon-2-combo-3489151": {
       "currency": "EUR",
@@ -2180,7 +4193,8 @@
       "samples": [
         359
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/montre-casio-digital-pour-homme-w-218hm-5bvef-3488203": {
       "currency": "EUR",
@@ -2191,7 +4205,8 @@
       "samples": [
         24.43
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/chargeur-allume-cigare-usb-c-pd-108w-3ports-lisen-prise-allume-cigare-usb-c-dark-gray-3489234": {
       "currency": "EUR",
@@ -2202,7 +4217,8 @@
       "samples": [
         6.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/legendes-pokemon-z-a-sur-nintendo-switch-via-225eur-sur-la-carte-selection-de-magasins-3489265": {
       "currency": "EUR",
@@ -2213,7 +4229,8 @@
       "samples": [
         22.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/staub-cocotte-en-fonte-24-cm-38-l-induction-fabrication-francaise-couvercle-a-picots-avec-systeme-dauto-arrosage-tous-feux-noir-3489192": {
       "currency": "EUR",
@@ -2224,7 +4241,8 @@
       "samples": [
         170.36
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/enceinte-portable-jbl-boombox-3-noir-3489099": {
       "currency": "EUR",
@@ -2235,7 +4253,8 @@
       "samples": [
         224.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/warships-tpg-gratuit-sur-ios-dematerialise-app-store-3489170": {
       "currency": "EGP",
@@ -2246,7 +4265,8 @@
       "samples": [
         2.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/gradient-watch-face-gratuit-sur-android-dematerialise-play-store-3489181": {
       "currency": "EGP",
@@ -2257,7 +4277,8 @@
       "samples": [
         1.49
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/30eur-a-100eur-offerts-en-carte-cadeau-sur-une-selection-darticles-krups-rowenta-calor-tefal-moulinex-3488383": {
       "currency": "EUR",
@@ -2269,7 +4290,8 @@
       "samples": [
         30
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/codes-promo/10eur-de-remise-des-149eur-dachat-et-50eur-des-499eur-dachat-3489102": {
       "currency": "EUR",
@@ -2281,7 +4303,8 @@
       "samples": [
         10
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/star-wars-kotor-sur-xbox-3488959": {
       "currency": "EUR",
@@ -2292,7 +4315,8 @@
       "samples": [
         4.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/hollister-5-t-shirts-bleu-100-coton-du-xs-au-xl-3489380": {
       "currency": "EUR",
@@ -2303,7 +4327,8 @@
       "samples": [
         27.9
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/guitare-electrique-sire-larry-carlton-l3-hh-gold-top-3489257": {
       "currency": "EUR",
@@ -2314,7 +4339,8 @@
       "samples": [
         285.39
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/cafe-grain-1kg-pour-espresso-intense-3489185": {
       "currency": "EUR",
@@ -2325,7 +4351,8 @@
       "samples": [
         12.74
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/ecran-pc-24-asus-tuf-gaming-vg249qml5a-full-hd-fast-ips-240-hz-03ms-3489157": {
       "currency": "EUR",
@@ -2336,7 +4363,8 @@
       "samples": [
         99.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/starship-troopers-extermination-ps5-3485957": {
       "currency": "EUR",
@@ -2347,7 +4375,8 @@
       "samples": [
         10.41
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/fiche-multiprise-legrand-triplite-blanc-3489427": {
       "currency": "EUR",
@@ -2358,7 +4387,8 @@
       "samples": [
         4.76
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/eurythmics-annie-lennox-dave-stewart-greatest-hits-3488417": {
       "currency": "EUR",
@@ -2369,7 +4399,8 @@
       "samples": [
         6.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/darwins-paradox-sur-xbox-series-xs-pc-dematerialise-3488272": {
       "currency": "EUR",
@@ -2380,7 +4411,8 @@
       "samples": [
         9.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/tiger-balm-baume-du-tigre-baume-blanc-effet-froid-apres-leffort-19-gvia-prevoyez-et-economisez-3488927": {
       "currency": "EUR",
@@ -2391,7 +4423,8 @@
       "samples": [
         5.88
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/quiksilver-everyday-volley-15-jamvolley-pour-homme-du-s-au-xxl-3489197": {
       "currency": "EUR",
@@ -2402,7 +4435,8 @@
       "samples": [
         10.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/taurus-grille-pain-1450w-double-fente-longue-6-niveaux-led-silencieux-3488143": {
       "currency": "EUR",
@@ -2413,7 +4447,8 @@
       "samples": [
         21.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/ecran-pc-315-acer-nitro-ei322qurp-incurve-wqhd-165hz-1ms-3488131": {
       "currency": "EUR",
@@ -2424,7 +4459,8 @@
       "samples": [
         129.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/sous-short-de-vtt-rockrider-all-mountain-et-enduro-feel-protection-d3o-taille-s-a-xxl-3443206": {
       "currency": "EUR",
@@ -2435,7 +4471,8 @@
       "samples": [
         39.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://dealabs.com/bons-plans/vinyle-jaune-jamiroquai-virtual-insanity-3489376": {
       "currency": "EUR",
@@ -2446,7 +4483,8 @@
       "samples": [
         15.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/fischer-cemento-express-310ml-gris-claro-relleno-de-reparacion-de-juntas-uso-interior-y-exterior-resistente-a-la-lluvia-310-ml-2123249": {
       "currency": "EUR",
@@ -2457,7 +4495,8 @@
       "samples": [
         5.79
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/casco-de-moto-modular-homologado-2121792": {
       "currency": "EUR",
@@ -2468,7 +4507,8 @@
       "samples": [
         56.9
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/terracotta-nintendo-switch-2123186": {
       "currency": "EUR",
@@ -2479,7 +4519,8 @@
       "samples": [
         19.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/adidas-mens-zapatilla-de-trail-running-terrex-tracefinder-2-climaproof-2123429": {
       "currency": "EUR",
@@ -2490,7 +4531,8 @@
       "samples": [
         49.77
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/streets-of-rage-4-steam-2123006": {
       "currency": "EUR",
@@ -2501,7 +4543,8 @@
       "samples": [
         4.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/juego-de-2-delantales-para-barbacoa-para-hombres-y-mujeres-2117601": {
       "currency": "EUR",
@@ -2512,7 +4555,8 @@
       "samples": [
         7.36
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/ufesa-batidora-de-mano-stellar-touchspeed-1500w-pantalla-digital-velocidad-tactil-variable-4-cuchillas-alta-eficiencia-2119148": {
       "currency": "EUR",
@@ -2523,7 +4567,8 @@
       "samples": [
         25.3
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/3-pares-adidas-unisex-calcetines-tobilleros-think-linear-2120541": {
       "currency": "EUR",
@@ -2534,7 +4579,8 @@
       "samples": [
         5.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/toalla-adidas-unisex-adulto-performance-pack-50x100-2120914": {
       "currency": "EUR",
@@ -2545,7 +4591,8 @@
       "samples": [
         9.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/chaqueta-acolchada-con-capucha-varios-colores-2123015": {
       "currency": "EUR",
@@ -2556,7 +4603,8 @@
       "samples": [
         20.79
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/thule-mochila-unisex-enroute-2123275": {
       "currency": "EUR",
@@ -2567,7 +4615,8 @@
       "samples": [
         34.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/mr-wonderful-set-de-agenda-pocket-a5-semanal-2027-2-bolis-borrables-bo-bo-el-principito-agenda-semana-vista-basica-de-enero-a-diciembre-2123402": {
       "currency": "EUR",
@@ -2578,7 +4627,8 @@
       "samples": [
         18.71
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/motos-kawasaki-rebajadas-con-seguro-a-todo-riesgo-gratis-eliminator-500-kle-500-z-900-a2-z-1100-se-y-versys-1100-se-2121902": {
       "currency": "EUR",
@@ -2589,7 +4639,8 @@
       "samples": [
         5.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/mochila-under-armour-hustle-lite-backpack-castlerocksteel-para-portatil-2121935": {
       "currency": "EUR",
@@ -2600,7 +4651,8 @@
       "samples": [
         20.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/the-witcher-3-wild-hunt-remastered-pc-gog-key-global-2123024": {
       "currency": "EUR",
@@ -2611,7 +4663,8 @@
       "samples": [
         12.79
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/polar-vela-100-hombre-gris-oscuro-calido-2112562": {
       "currency": "EUR",
@@ -2622,7 +4675,8 @@
       "samples": [
         13.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/halo-campaign-evolved-dlc-foundry-armory-pack-2122921": {
       "currency": "EUR",
@@ -2633,7 +4687,8 @@
       "samples": [
         39.95
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/educa-conector-logico-juego-educativo-electronico-ref-17319-negro-2123096": {
       "currency": "EUR",
@@ -2644,7 +4699,8 @@
       "samples": [
         8.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/cazadora-efecto-piel-burdeos-y-marron-bershka-2123344": {
       "currency": "EUR",
@@ -2655,7 +4711,8 @@
       "samples": [
         20.15
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/gamesir-nova-lite-2-mando-inalambrico-bluetooth-para-nintendo-switch-iphone-android-y-pc-2123430": {
       "currency": "EUR",
@@ -2666,7 +4723,8 @@
       "samples": [
         12.84
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/songmics-estanterias-almacenaje-juego-de-2-5-niveles-180-x-90-x-40-cm-2091583": {
       "currency": "EUR",
@@ -2677,7 +4735,8 @@
       "samples": [
         44.95
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/carioca-set-de-12-acuarelas-neon-2122709": {
       "currency": "EUR",
@@ -2688,7 +4747,8 @@
       "samples": [
         2.45
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/hauck-duett-2-carrito-para-hermanos-con-capazo-y-segundo-asiento-black-2122550": {
       "currency": "EUR",
@@ -2699,7 +4759,8 @@
       "samples": [
         181.73
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/2x-halls-citricos-mix-caramelos-duros-sabor-citrico-4-x-32g-052eur-unidad-2123340": {
       "currency": "EUR",
@@ -2710,7 +4771,8 @@
       "samples": [
         4.18
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/clear-river-games-toaplan-arcade-collection-vol-1-nintendo-switch-al-2123143": {
       "currency": "EUR",
@@ -2721,7 +4783,8 @@
       "samples": [
         19.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/ravensburger-puzzle-cuatro-estaciones-4-rompecabezas-de-500-piezas-4-paisajes-2123343": {
       "currency": "EUR",
@@ -2732,7 +4795,8 @@
       "samples": [
         25.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/rain-x-limpiaparabrisas-coche-antilluvia-5l-proteccion-hasta-5oc-2123302": {
       "currency": "EUR",
@@ -2743,7 +4807,8 @@
       "samples": [
         6.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/mono-de-moto-alpinestars-missile-v2-1-pz-clase-aaa-perforado-compatible-techair-5-2-colores-tallas-de-48-a-56-en-los-dos-2123319": {
       "currency": "EUR",
@@ -2754,7 +4819,8 @@
       "samples": [
         590.38
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://chollometro.com/ofertas/lotus-original-caramelo-pack-de-10-10-x-250g-paquete-2123251": {
       "currency": "EUR",
@@ -2765,7 +4831,8 @@
       "samples": [
         14.47
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/stanley-flip-straw-07l-azure-met-levenslange-garantie-amazon-433007": {
       "currency": "EUR",
@@ -2776,7 +4843,8 @@
       "samples": [
         22.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/beurer-gs-215-boats-digitale-weegschaal-433005": {
       "currency": "EUR",
@@ -2787,7 +4855,8 @@
       "samples": [
         2.95
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/android-wingspan-50-korting-432926": {
       "currency": "EUR",
@@ -2798,7 +4867,8 @@
       "samples": [
         5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/weekend-duinrell-2-nachten-in-duingalow-winter-fundays-4-of-6p-met-flinke-korting-433004": {
       "currency": "EUR",
@@ -2809,7 +4879,8 @@
       "samples": [
         199
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/httpswwwfuelforfanscomnlnlsalecgidsalepmin02c00prefn1pimitemcategoryprefv1caps2fmutsen-432998": {
       "currency": "EUR",
@@ -2820,7 +4891,8 @@
       "samples": [
         24
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/tosy-picture-cube-enchanted-holiday-6-in-1-magnetische-fotopuzzel-at-amazonde-432979": {
       "currency": "EUR",
@@ -2831,7 +4903,8 @@
       "samples": [
         5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/fiep-beddengoedset-140x200-432997": {
       "currency": "EUR",
@@ -2842,7 +4915,8 @@
       "samples": [
         16.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/kelfort-36-delige-decoupeerzaagbladenset-voor-slechts-eur1109-89-hout-metaal-laminaat-en-kunststof-at-toolsvoordelig-433000": {
       "currency": "EUR",
@@ -2853,7 +4927,8 @@
       "samples": [
         11.09
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://nl.pepper.com/aanbiedingen/bosch-combinatiekoelkast-60-cm-279-l-no-frost-wit-kgn33nweb-432957": {
       "currency": "EUR",
@@ -2864,7 +4939,8 @@
       "samples": [
         411.99
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989685": {
       "currency": "USD",
@@ -2876,7 +4952,8 @@
       "samples": [
         95.98
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989681": {
       "currency": "USD",
@@ -2887,7 +4964,8 @@
       "samples": [
         154.5
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989680": {
       "currency": "USD",
@@ -2898,7 +4976,8 @@
       "samples": [
         4
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989679": {
       "currency": "USD",
@@ -2909,7 +4988,8 @@
       "samples": [
         1
       ],
-      "lastSeenAt": 1797699145648
+      "lastSeenAt": 1797699145648,
+      "firstSeenAt": 1797699145648
     },
     "https://ozbargain.com.au/node/989606": {
       "currency": "USD",
@@ -12992,34 +15072,6 @@
       "lastSeenAt": 1797630498729,
       "firstSeenAt": 1797630498729
     },
-    "https://dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 21,
-      "minPrice": 21,
-      "maxPrice": 21,
-      "medianPrice": 21,
-      "samples": [
-        21,
-        21
-      ],
-      "lastSeenAt": 1797630498729,
-      "firstSeenAt": 1797630498729
-    },
-    "https://dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 900,
-      "minPrice": 900,
-      "maxPrice": 900,
-      "medianPrice": 900,
-      "regularMax": 1800,
-      "samples": [
-        900,
-        900,
-        900
-      ],
-      "lastSeenAt": 1797630498729,
-      "firstSeenAt": 1797630498729
-    },
     "https://dealnews.com/HNH-1-16-RC-Remote-Control-Monster-Truck-for-From-23-free-shipping-w-35/22464627.html?iref=rss": {
       "currency": "USD",
       "lastPrice": 23,
@@ -13335,19 +15387,6 @@
       "lastSeenAt": 1797630498729,
       "firstSeenAt": 1797630498729
     },
-    "https://dealnews.com/products/Jomgand/Jomgand-3-750-A-12-V-Portable-Jump-Starter/562704.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 29,
-      "minPrice": 29,
-      "maxPrice": 29,
-      "medianPrice": 29,
-      "regularMax": 69.95,
-      "samples": [
-        29
-      ],
-      "lastSeenAt": 1797630498729,
-      "firstSeenAt": 1797630498729
-    },
     "https://dealnews.com/Abercrombie-Fitch-Mens-Sale-Up-to-30-off-free-shipping-w-99/22516454.html?iref=rss": {
       "currency": "USD",
       "lastPrice": 99,
@@ -13515,18 +15554,6 @@
       "medianPrice": 59,
       "samples": [
         59
-      ],
-      "lastSeenAt": 1797630498729,
-      "firstSeenAt": 1797630498729
-    },
-    "https://dealnews.com/Vamvo-Portable-1080-P-Mini-Projector-w-Wi-Fi-HDMI-USB-for-76-free-shipping/22501039.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 76,
-      "minPrice": 76,
-      "maxPrice": 76,
-      "medianPrice": 76,
-      "samples": [
-        76
       ],
       "lastSeenAt": 1797630498729,
       "firstSeenAt": 1797630498729
@@ -15535,20 +17562,6 @@
       "samples": [
         5,
         5
-      ],
-      "lastSeenAt": 1797596733168,
-      "firstSeenAt": 1797596733168
-    },
-    "https://dealnews.com/Double-Base-65-3-Adjustable-Head-Floor-Lamp-for-46-free-shipping/22489849.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 46,
-      "minPrice": 46,
-      "maxPrice": 46,
-      "medianPrice": 46,
-      "samples": [
-        46,
-        46,
-        46
       ],
       "lastSeenAt": 1797596733168,
       "firstSeenAt": 1797596733168
@@ -30232,20 +32245,6 @@
       "lastSeenAt": 1797454634054,
       "firstSeenAt": 1797454634054
     },
-    "https://dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 36,
-      "minPrice": 36,
-      "maxPrice": 36,
-      "medianPrice": 36,
-      "regularMax": 60,
-      "samples": [
-        36,
-        36
-      ],
-      "lastSeenAt": 1797454634054,
-      "firstSeenAt": 1797454634054
-    },
     "https://dealnews.com/Leonc-RGB-CCT-65-Smart-Floor-Lamp-for-40-free-shipping/22477345.html?iref=rss": {
       "currency": "USD",
       "lastPrice": 40,
@@ -30342,18 +32341,6 @@
       "medianPrice": 21,
       "samples": [
         21
-      ],
-      "lastSeenAt": 1797454634054,
-      "firstSeenAt": 1797454634054
-    },
-    "https://slickdeals.net/f/20532636-cincom-cm-018a-calf-foot-air-compression-massager-with-3-intensity-levels-2-extension-39": {
-      "currency": "USD",
-      "lastPrice": 39,
-      "minPrice": 39,
-      "maxPrice": 39,
-      "medianPrice": 39,
-      "samples": [
-        39
       ],
       "lastSeenAt": 1797454634054,
       "firstSeenAt": 1797454634054
@@ -30500,18 +32487,6 @@
       "medianPrice": 249,
       "samples": [
         249
-      ],
-      "lastSeenAt": 1797454634054,
-      "firstSeenAt": 1797454634054
-    },
-    "https://slickdeals.net/f/20538585-2-pack-taiofan-magnetic-rechargeable-electric-hand-warmers-w-led-display-various-6-99-free-shipping-w-prime-or-on-35": {
-      "currency": "USD",
-      "lastPrice": 7,
-      "minPrice": 7,
-      "maxPrice": 7,
-      "medianPrice": 7,
-      "samples": [
-        7
       ],
       "lastSeenAt": 1797454634054,
       "firstSeenAt": 1797454634054
@@ -30733,19 +32708,6 @@
       "medianPrice": 90,
       "samples": [
         90
-      ],
-      "lastSeenAt": 1797454634054,
-      "firstSeenAt": 1797454634054
-    },
-    "https://dealnews.com/Nakiri-Chef-Knife-for-19-free-shipping-w-Prime/22501054.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 19,
-      "minPrice": 19,
-      "maxPrice": 19,
-      "medianPrice": 19,
-      "regularMax": 22,
-      "samples": [
-        19
       ],
       "lastSeenAt": 1797454634054,
       "firstSeenAt": 1797454634054
@@ -37090,27 +39052,6 @@
       "lastSeenAt": 1797342523679,
       "firstSeenAt": 1797342523679
     },
-    "https://townteam.com/products/5639011834": {
-      "currency": "EGP",
-      "lastPrice": 299,
-      "minPrice": 299,
-      "maxPrice": 299,
-      "medianPrice": 299,
-      "regularMax": 1799,
-      "samples": [
-        299,
-        299,
-        299,
-        299,
-        299,
-        299,
-        299,
-        299,
-        299
-      ],
-      "lastSeenAt": 1797342523679,
-      "firstSeenAt": 1797342523679
-    },
     "https://townteam.com/products/5638670524": {
       "currency": "EGP",
       "lastPrice": 399,
@@ -37792,18 +39733,6 @@
       "regularMax": 35,
       "samples": [
         2
-      ],
-      "lastSeenAt": 1797342523679,
-      "firstSeenAt": 1797342523679
-    },
-    "https://dealnews.com/products/Oukitel/Oukitel-WP68-Air-5-G-Rugged-Smartphone/559822.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 350,
-      "minPrice": 350,
-      "maxPrice": 350,
-      "medianPrice": 350,
-      "samples": [
-        350
       ],
       "lastSeenAt": 1797342523679,
       "firstSeenAt": 1797342523679
@@ -43461,19 +45390,6 @@
       "medianPrice": 50,
       "samples": [
         50
-      ],
-      "lastSeenAt": 1797196482165,
-      "firstSeenAt": 1797196482165
-    },
-    "https://slickdeals.net/f/20467608-men-heated-vest-with-16000mah-battery-pack-included-electric-vests-15-heating-zone-3-heating-levels-machine-washable-up-to-12h-runtime-47-99": {
-      "currency": "USD",
-      "lastPrice": 48,
-      "minPrice": 48,
-      "maxPrice": 48,
-      "medianPrice": 48,
-      "regularMax": 99.99,
-      "samples": [
-        48
       ],
       "lastSeenAt": 1797196482165,
       "firstSeenAt": 1797196482165
@@ -63597,1888 +65513,6 @@
         1250,
         1250,
         1250
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw70010359-4277": {
-      "currency": "EGP",
-      "lastPrice": 1250,
-      "minPrice": 1250,
-      "maxPrice": 1250,
-      "medianPrice": 1250,
-      "regularMax": 1950,
-      "samples": [
-        1250,
-        1250
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddm28005574-1171": {
-      "currency": "EGP",
-      "lastPrice": 950,
-      "minPrice": 950,
-      "maxPrice": 950,
-      "medianPrice": 950,
-      "regularMax": 1750,
-      "samples": [
-        950,
-        950
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw41009475-4791": {
-      "currency": "EGP",
-      "lastPrice": 4250,
-      "minPrice": 4250,
-      "maxPrice": 4250,
-      "medianPrice": 4250,
-      "regularMax": 5750,
-      "samples": [
-        4250,
-        4250
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/HSBC-Premier-Earn-up-to-3-000/22169877.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 3000,
-      "minPrice": 3000,
-      "maxPrice": 3000,
-      "medianPrice": 3000,
-      "samples": [
-        3000,
-        3000
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://townteam.com/products/5637742253": {
-      "currency": "EGP",
-      "lastPrice": 399,
-      "minPrice": 399,
-      "maxPrice": 399,
-      "medianPrice": 399,
-      "regularMax": 2599,
-      "samples": [
-        399,
-        399,
-        399,
-        399,
-        399
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw31009358-032": {
-      "currency": "EGP",
-      "lastPrice": 2500,
-      "minPrice": 2500,
-      "maxPrice": 2500,
-      "medianPrice": 2500,
-      "regularMax": 5750,
-      "samples": [
-        2500,
-        2500,
-        2500,
-        2500,
-        2500,
-        2500,
-        2500
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw70010366-038": {
-      "currency": "EGP",
-      "lastPrice": 1250,
-      "minPrice": 1250,
-      "maxPrice": 1250,
-      "medianPrice": 1250,
-      "regularMax": 1950,
-      "samples": [
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250,
-        1250
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://gourmetegypt.com/reqaf-brown-nose-milk-chocolate-drip-coffee": {
-      "currency": "EGP",
-      "lastPrice": 243,
-      "minPrice": 243,
-      "maxPrice": 243,
-      "medianPrice": 243,
-      "regularMax": 485,
-      "samples": [
-        243
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://gourmetegypt.com/reqaf-costa-rica-coffee-drip-bags": {
-      "currency": "EGP",
-      "lastPrice": 300,
-      "minPrice": 300,
-      "maxPrice": 300,
-      "medianPrice": 300,
-      "regularMax": 600,
-      "samples": [
-        300
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://gourmetegypt.com/reqaf-drip-coffee-bags-brazil-decaf": {
-      "currency": "EGP",
-      "lastPrice": 260,
-      "minPrice": 260,
-      "maxPrice": 260,
-      "medianPrice": 260,
-      "regularMax": 520,
-      "samples": [
-        260
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://townteam.com/products/5638842511": {
-      "currency": "EGP",
-      "lastPrice": 1799,
-      "minPrice": 1799,
-      "maxPrice": 1799,
-      "medianPrice": 1799,
-      "regularMax": 6399,
-      "samples": [
-        1799
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://townteam.com/products/5638554223": {
-      "currency": "EGP",
-      "lastPrice": 329,
-      "minPrice": 329,
-      "maxPrice": 329,
-      "medianPrice": 329,
-      "regularMax": 1999,
-      "samples": [
-        329
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw28010096-100": {
-      "currency": "EGP",
-      "lastPrice": 1750,
-      "minPrice": 1750,
-      "maxPrice": 1750,
-      "medianPrice": 1750,
-      "regularMax": 2950,
-      "samples": [
-        1750
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw41010222-026": {
-      "currency": "EGP",
-      "lastPrice": 1950,
-      "minPrice": 1950,
-      "maxPrice": 1950,
-      "medianPrice": 1950,
-      "regularMax": 3950,
-      "samples": [
-        1950
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dalydress.com/products/ddw90009990-100": {
-      "currency": "EGP",
-      "lastPrice": 500,
-      "minPrice": 500,
-      "maxPrice": 500,
-      "medianPrice": 500,
-      "regularMax": 950,
-      "samples": [
-        500
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20494554-citizen-mens-eco-drive-sport-casual-43mm-stainless-steel-bm7557-11e-245-amazon": {
-      "currency": "USD",
-      "lastPrice": 245,
-      "minPrice": 245,
-      "maxPrice": 245,
-      "medianPrice": 245,
-      "samples": [
-        245
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20496519-32-x-12-honey-can-do-folding-tabletop-ironing-board-w-iron-rest-blue-4-99-free-shipping-w-prime": {
-      "currency": "USD",
-      "lastPrice": 5,
-      "minPrice": 5,
-      "maxPrice": 5,
-      "medianPrice": 5,
-      "regularMax": 6,
-      "samples": [
-        5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20496039-4-99-the-walking-dead-the-telltale-definitive-series-steam": {
-      "currency": "USD",
-      "lastPrice": 5,
-      "minPrice": 5,
-      "maxPrice": 5,
-      "medianPrice": 5,
-      "samples": [
-        5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20498820-santoki-lego-torch-flashlight-blue-red-yellow-12-free-pickup": {
-      "currency": "USD",
-      "lastPrice": 12,
-      "minPrice": 12,
-      "maxPrice": 12,
-      "medianPrice": 12,
-      "samples": [
-        12
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20495964-apple-tv-the-lord-of-the-rings-hobbit-trilogies-4k-extended-edition-14-99": {
-      "currency": "USD",
-      "lastPrice": 15,
-      "minPrice": 15,
-      "maxPrice": 15,
-      "medianPrice": 15,
-      "samples": [
-        15
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20494107-6-5-oz-betty-crocker-pizza-crust-mix-1-21-w-s-s": {
-      "currency": "USD",
-      "lastPrice": 1.2,
-      "minPrice": 1.2,
-      "maxPrice": 1.2,
-      "medianPrice": 1.2,
-      "samples": [
-        1.2
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20494380-lego-minifigures-100-piece-puzzle-set-6-pack-11-24": {
-      "currency": "USD",
-      "lastPrice": 11.25,
-      "minPrice": 11.25,
-      "maxPrice": 11.25,
-      "medianPrice": 11.25,
-      "samples": [
-        11.25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99": {
-      "currency": "USD",
-      "lastPrice": 30,
-      "minPrice": 30,
-      "maxPrice": 30,
-      "medianPrice": 30,
-      "samples": [
-        30
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20502750-walgreens-photo-8-x-10-photo-print-free-free-store-pickup": {
-      "currency": "USD",
-      "lastPrice": 4.49,
-      "minPrice": 4.49,
-      "maxPrice": 4.49,
-      "medianPrice": 4.49,
-      "samples": [
-        4.49
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20502492-dick-s-sporting-goods-50-gift-card-digital-42-50": {
-      "currency": "USD",
-      "lastPrice": 50,
-      "minPrice": 50,
-      "maxPrice": 50,
-      "medianPrice": 50,
-      "samples": [
-        50
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20459859-19-99-thermalright-tl-m12q-120mm-argb-daisy-chain-cpu-case-fan-3-fans-at-amazon": {
-      "currency": "USD",
-      "lastPrice": 20,
-      "minPrice": 20,
-      "maxPrice": 20,
-      "medianPrice": 20,
-      "regularMax": 25,
-      "samples": [
-        20
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20501724-magic-the-gathering-secrets-of-strixhaven-eerie-60-card-theme-deck-11-22-free-shipping-w-prime-or-on-35": {
-      "currency": "USD",
-      "lastPrice": 11.2,
-      "minPrice": 11.2,
-      "maxPrice": 11.2,
-      "medianPrice": 11.2,
-      "samples": [
-        11.2
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20501727-nike-men-s-ava-x-mesh-shoes-2-colors-50-98": {
-      "currency": "USD",
-      "lastPrice": 51,
-      "minPrice": 51,
-      "maxPrice": 51,
-      "medianPrice": 51,
-      "samples": [
-        51
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20471835-ozark-trail-women-s-and-women-s-plus-hike-tank-top-sizes-xs-3x-3-colors-3-87": {
-      "currency": "USD",
-      "lastPrice": 3.85,
-      "minPrice": 3.85,
-      "maxPrice": 3.85,
-      "medianPrice": 3.85,
-      "samples": [
-        3.85
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20208549-one-18v-cordless-6-tool-combo-kit-with-compact-battery-4-0-ah-battery-and-charger": {
-      "currency": "USD",
-      "lastPrice": 199,
-      "minPrice": 199,
-      "maxPrice": 199,
-      "medianPrice": 199,
-      "samples": [
-        199
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20493192-haggar-life-khaki-comfort-pant-29-98-free-shipping": {
-      "currency": "USD",
-      "lastPrice": 30,
-      "minPrice": 30,
-      "maxPrice": 30,
-      "medianPrice": 30,
-      "samples": [
-        30
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20501559-costway-14-position-folding-floor-chair-w-back-support-3-colors-39-99-free-shipping": {
-      "currency": "USD",
-      "lastPrice": 40,
-      "minPrice": 40,
-      "maxPrice": 40,
-      "medianPrice": 40,
-      "samples": [
-        40
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20495475-dewalt-8-piece-bi-metal-hole-saw-kit-29-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35": {
-      "currency": "USD",
-      "lastPrice": 30,
-      "minPrice": 30,
-      "maxPrice": 30,
-      "medianPrice": 30,
-      "regularMax": 35,
-      "samples": [
-        30
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20497935-refurb-samsung-galaxy-z-fold6-512gb-f956u-unlocked-good-539-99": {
-      "currency": "USD",
-      "lastPrice": 517.5,
-      "minPrice": 517.5,
-      "maxPrice": 517.5,
-      "medianPrice": 517.5,
-      "samples": [
-        517.5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20497947-50-pack-dewalt-tungsten-carbide-utility-blades-13-97-free-shipping": {
-      "currency": "USD",
-      "lastPrice": 14,
-      "minPrice": 14,
-      "maxPrice": 14,
-      "medianPrice": 14,
-      "samples": [
-        14
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20499135-3-count-philips-norelco-oneblade-360-replacement-blades-17-97-w-s-s-free-shipping-w-prime-or-on-35": {
-      "currency": "USD",
-      "lastPrice": 17.95,
-      "minPrice": 17.95,
-      "maxPrice": 17.95,
-      "medianPrice": 17.95,
-      "samples": [
-        17.95
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20491617-45-lb-fitplam-5-in-1-adjustable-pe-dumbbell-weight-set-55-99-free-shipping": {
-      "currency": "USD",
-      "lastPrice": 56,
-      "minPrice": 56,
-      "maxPrice": 56,
-      "medianPrice": 56,
-      "samples": [
-        56
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20501634-65w-amazon-basics-usb-c-gan-wall-charger-white-9-50-free-shipping-w-prime-or-on-35": {
-      "currency": "USD",
-      "lastPrice": 9.5,
-      "minPrice": 9.5,
-      "maxPrice": 9.5,
-      "medianPrice": 9.5,
-      "samples": [
-        9.5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://slickdeals.net/f/20492199-obla-men-s-lightweight-1-4-zip-golf-pullover-w-contrast-collar-s-3xl-various-colors-16-49-free-shipping-w-prime-or-on-35": {
-      "currency": "USD",
-      "lastPrice": 16.5,
-      "minPrice": 16.5,
-      "maxPrice": 16.5,
-      "medianPrice": 16.5,
-      "samples": [
-        16.5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Kohls-Christmas-Gift-Ideas-for-Under-15-free-shipping-w-49/22481284.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 15,
-      "minPrice": 15,
-      "maxPrice": 15,
-      "medianPrice": 15,
-      "regularMax": 49,
-      "samples": [
-        15
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Christmas-Sweater-Deals-at-Kohls-for-From-15-free-shipping-w-49/22481282.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 15,
-      "minPrice": 15,
-      "maxPrice": 15,
-      "medianPrice": 15,
-      "regularMax": 49,
-      "samples": [
-        15
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/X-Sense/X-Sense-Smart-Smoke-Alarm/499176.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 27,
-      "minPrice": 27,
-      "maxPrice": 27,
-      "medianPrice": 27,
-      "samples": [
-        27
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/Astro-AI/Astro-AI-H2-Pro-Cordless-Tire-Inflator/499557.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 22,
-      "minPrice": 22,
-      "maxPrice": 22,
-      "medianPrice": 22,
-      "regularMax": 62.99,
-      "samples": [
-        22
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Coors-Mens-Deer-Fairisle-Christmas-Sweater-for-18-free-shipping-w-35/22481266.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 18,
-      "minPrice": 18,
-      "maxPrice": 18,
-      "medianPrice": 18,
-      "regularMax": 35,
-      "samples": [
-        18
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Elf-Mens-Santa-I-Know-Him-Graphic-Ugly-Christmas-Sweater-for-20-free-shipping-w-35/22481249.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 20,
-      "minPrice": 20,
-      "maxPrice": 20,
-      "medianPrice": 20,
-      "regularMax": 35,
-      "samples": [
-        20
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/15-Night-Central-America-5-Country-Hotel-and-Tour-Vacation-for-From-7-880-for-2/22481170.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 7880,
-      "minPrice": 7880,
-      "maxPrice": 7880,
-      "medianPrice": 7880,
-      "samples": [
-        7880
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Amazon-Basics-Electronics-Deals-at-Woot-for-From-4-99-free-shipping-w-Prime/22481231.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 4.99,
-      "minPrice": 4.99,
-      "maxPrice": 4.99,
-      "medianPrice": 4.99,
-      "samples": [
-        4.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Scratch-Dent-Shark-Ninja-Home-Faves-Deals-at-Woot-for-From-63-free-shipping-w-Prime/22481230.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 63,
-      "minPrice": 63,
-      "maxPrice": 63,
-      "medianPrice": 63,
-      "samples": [
-        63
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Fab-Fit-Fun-2026-Holiday-Mystery-Beauty-Box-w-5-Skin-Care-Products-for-30-free-shipping-w-35/22481214.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 30,
-      "minPrice": 30,
-      "maxPrice": 30,
-      "medianPrice": 30,
-      "regularMax": 35,
-      "samples": [
-        30
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Hi-Na-Collapsible-Shower-Threshold-Water-Dam-for-23-free-shipping-w-Prime/22481211.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 23,
-      "minPrice": 23,
-      "maxPrice": 23,
-      "medianPrice": 23,
-      "samples": [
-        23
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Voxlino-Route-66-Centennial-Challenge-Coin-w-Acrylic-Case-for-7-free-shipping-w-Prime/22481210.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 7,
-      "minPrice": 7,
-      "maxPrice": 7,
-      "medianPrice": 7,
-      "samples": [
-        7
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Pinspark-Mens-UPF-50-Golf-Polo-Shirt-for-from-13-free-shipping-w-Prime/22481191.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 13,
-      "minPrice": 13,
-      "maxPrice": 13,
-      "medianPrice": 13,
-      "samples": [
-        13
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/Wellue/Wellue-Tunnel-Type-Blood-Pressure-Monitor/569996.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 99,
-      "minPrice": 99,
-      "maxPrice": 99,
-      "medianPrice": 99,
-      "samples": [
-        99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Magic-The-Gathering-Star-Trek-Collectors-Edition-Commander-Deck-Bundle-for-443-free-shipping/22481189.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 443,
-      "minPrice": 443,
-      "maxPrice": 443,
-      "medianPrice": 443,
-      "samples": [
-        443
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/Delamu/Delamu-23-5-x-15-4-Stone-Dish-Drying-Mat/569988.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 17,
-      "minPrice": 17,
-      "maxPrice": 17,
-      "medianPrice": 17,
-      "samples": [
-        17
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/Nespresso/Breville-Nespresso-Vertuo-Pop-Deluxe-Coffee-and-Espresso-Maker/568243.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 89,
-      "minPrice": 89,
-      "maxPrice": 89,
-      "medianPrice": 89,
-      "samples": [
-        89
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Ferrero-Rocher-16-Pack-for-3-for-14-via-Sub-Save-free-shipping-w-Prime/22481186.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 14,
-      "minPrice": 14,
-      "maxPrice": 14,
-      "medianPrice": 14,
-      "samples": [
-        14
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Pixel-Character-Borosilicate-Glass-Whiskey-Decanter-w-Stopper-for-25-free-shipping-w-Prime/22481169.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 25,
-      "minPrice": 25,
-      "maxPrice": 25,
-      "medianPrice": 25,
-      "samples": [
-        25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Swivel-Bike-Wall-Mount-for-21-free-shipping-w-Prime/22481151.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 21,
-      "minPrice": 21,
-      "maxPrice": 21,
-      "medianPrice": 21,
-      "samples": [
-        21
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/10-Foot-LED-Christmas-Ladder-Lights-for-15-free-shipping-w-Prime/22481150.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 15,
-      "minPrice": 15,
-      "maxPrice": 15,
-      "medianPrice": 15,
-      "samples": [
-        15
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Softa-Mikor-King-Japanese-Joinery-Solid-Wood-Bed-Frame-for-340-free-shipping/22481149.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 340,
-      "minPrice": 340,
-      "maxPrice": 340,
-      "medianPrice": 340,
-      "regularMax": 550,
-      "samples": [
-        340
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Lafati-5-Ton-Hydraulic-Car-Ramps-2-Pack-for-140-free-shipping/22481147.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 140,
-      "minPrice": 140,
-      "maxPrice": 140,
-      "medianPrice": 140,
-      "samples": [
-        140
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Ordora-8-Tier-Adjustable-Pots-and-Pans-Organizer-for-21-free-shipping-w-Prime/22481146.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 21,
-      "minPrice": 21,
-      "maxPrice": 21,
-      "medianPrice": 21,
-      "samples": [
-        21
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Pudolla-Mens-Lightweight-Stretch-Golf-Pants-for-from-28-free-shipping/22481144.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 28,
-      "minPrice": 28,
-      "maxPrice": 28,
-      "medianPrice": 28,
-      "samples": [
-        28
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Oakley-Mens-Thermonuclear-Protection-Shell-Jacket-M-only-for-68-free-shipping/22481143.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 68,
-      "minPrice": 68,
-      "maxPrice": 68,
-      "medianPrice": 68,
-      "samples": [
-        68
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/APMEX-12-Days-of-Deals-Bullion-Sale-for-From-8-59-free-shipping-on-orders-over-199/22481127.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 8.59,
-      "minPrice": 8.59,
-      "maxPrice": 8.59,
-      "medianPrice": 8.59,
-      "samples": [
-        8.59
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Steel-City-Collectibles-Stocking-Stuffers-for-50-under-50-shipping-varies/22481126.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 50,
-      "minPrice": 50,
-      "maxPrice": 50,
-      "medianPrice": 50,
-      "samples": [
-        50
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Apexshift-Mens-Warm-Fleece-Winter-Parka-for-50-free-shipping/22481125.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 50,
-      "minPrice": 50,
-      "maxPrice": 50,
-      "medianPrice": 50,
-      "samples": [
-        50
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Kinder-Joy-6-Pack-for-5-free-shipping-w-Prime/22481110.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 5,
-      "minPrice": 5,
-      "maxPrice": 5,
-      "medianPrice": 5,
-      "samples": [
-        5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Dockers-Mens-Carlton-Chukka-Boots-for-25-free-shipping-w-35/22481108.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 25,
-      "minPrice": 25,
-      "maxPrice": 25,
-      "medianPrice": 25,
-      "regularMax": 35,
-      "samples": [
-        25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Upper-Deck-2025-Fleer-Ultra-Superman-Hobby-Box-for-93-free-shipping/22481107.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 93,
-      "minPrice": 93,
-      "maxPrice": 93,
-      "medianPrice": 93,
-      "regularMax": 160,
-      "samples": [
-        93
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Dockers-Mens-Carlton-Chukka-Boots-for-25-free-shipping-w-35/22481087.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 25,
-      "minPrice": 25,
-      "maxPrice": 25,
-      "medianPrice": 25,
-      "regularMax": 35,
-      "samples": [
-        25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/products/Lavazza/Lavazza-Gran-Riserva-Filtro-Whole-Bean-Coffee-Dark-Roast-2-2-LB-Bag/259451.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 10,
-      "minPrice": 10,
-      "maxPrice": 10,
-      "medianPrice": 10,
-      "samples": [
-        10
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/New-Balance-Mens-Fresh-Foam-Arishi-v4-Shoes-for-56-free-shipping/22478202.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 56,
-      "minPrice": 56,
-      "maxPrice": 56,
-      "medianPrice": 56,
-      "samples": [
-        56
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/New-Balance-Mens-MX608-v5-Leather-Training-Shoes-for-60-free-shipping/22478201.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 60,
-      "minPrice": 60,
-      "maxPrice": 60,
-      "medianPrice": 60,
-      "samples": [
-        60
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealnews.com/Calvin-Klein-Mens-Plaid-Yarn-Dyed-Scarf-for-28-free-shipping-w-50/22478184.html?iref=rss": {
-      "currency": "USD",
-      "lastPrice": 28,
-      "minPrice": 28,
-      "maxPrice": 28,
-      "medianPrice": 28,
-      "regularMax": 50,
-      "samples": [
-        28
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/red-dead-redemption-2-ultimate-edtion-xbox-one-uk-5059981": {
-      "currency": "GBP",
-      "lastPrice": 12.99,
-      "minPrice": 12.99,
-      "maxPrice": 12.99,
-      "medianPrice": 12.99,
-      "samples": [
-        12.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/gritin-gen-3-book-light-for-reading-6-colours-6-brightness-650mah-long-lasting-rechargeable-mini-clip-on-lamp-sb-flying-storefba-5059081": {
-      "currency": "GBP",
-      "lastPrice": 5.99,
-      "minPrice": 5.99,
-      "maxPrice": 5.99,
-      "medianPrice": 5.99,
-      "samples": [
-        5.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/ugreen-25-inch-hard-drive-enclosure-5gbps-usb-30-ssd-enclosure-samsung-870-evo-wd-and-crucial-drives-sold-by-ugreen-group-limited-uk-5058844": {
-      "currency": "GBP",
-      "lastPrice": 7.46,
-      "minPrice": 7.46,
-      "maxPrice": 7.46,
-      "medianPrice": 7.46,
-      "samples": [
-        7.46
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/kraken-black-spiced-rum-ss-ps1894-black-cherry-madagascan-vanilladark-caramel-cornish-sea-salt-70cl-5059908": {
-      "currency": "GBP",
-      "lastPrice": 19.94,
-      "minPrice": 19.94,
-      "maxPrice": 19.94,
-      "medianPrice": 19.94,
-      "samples": [
-        19.94
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/dwarflab-dwarf-mini-smart-telescope-sold-by-dwarf-lab-fba-5058879": {
-      "currency": "GBP",
-      "lastPrice": 339.15,
-      "minPrice": 339.15,
-      "maxPrice": 339.15,
-      "medianPrice": 339.15,
-      "samples": [
-        339.15
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/jack-daniels-tennessee-whiskey-1l-5059810": {
-      "currency": "GBP",
-      "lastPrice": 20,
-      "minPrice": 20,
-      "maxPrice": 20,
-      "medianPrice": 20,
-      "samples": [
-        20
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/5-nts-2-adults-2-children-feb-half-term-break-20-25-feb-apartment-wkitchen-tenerife-ps115pp-ps23pppn-incl-liverpool-flights-5059760": {
-      "currency": "GBP",
-      "lastPrice": 460.04,
-      "minPrice": 460.04,
-      "maxPrice": 460.04,
-      "medianPrice": 460.04,
-      "samples": [
-        460.04
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/lego-ideas-21330-ideas-home-alone-5059818": {
-      "currency": "GBP",
-      "lastPrice": 229.99,
-      "minPrice": 229.99,
-      "maxPrice": 229.99,
-      "medianPrice": 229.99,
-      "samples": [
-        229.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/good-refurbished-eufy-security-solocam-e30-2k-solar-security-camera-outdoor-wireless-wcode-at-anker-refurbished-shop-5059952": {
-      "currency": "GBP",
-      "lastPrice": 40.94,
-      "minPrice": 40.94,
-      "maxPrice": 40.94,
-      "medianPrice": 40.94,
-      "samples": [
-        40.94
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/south-park-mr-hankey-squishy-pen-5059856": {
-      "currency": "GBP",
-      "lastPrice": 0.99,
-      "minPrice": 0.99,
-      "maxPrice": 0.99,
-      "medianPrice": 0.99,
-      "samples": [
-        0.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/winmau-navigator-23g-90-tungsten-darts-set-free-cc-5059213": {
-      "currency": "GBP",
-      "lastPrice": 20,
-      "minPrice": 20,
-      "maxPrice": 20,
-      "medianPrice": 20,
-      "samples": [
-        20
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/astonish-specialist-platinum-all-in-1-dishwasher-capsules-2-x-42-pack-all-in-1-cleaning-cuts-through-dried-on-grease-built-in-salt-5059842": {
-      "currency": "GBP",
-      "lastPrice": 6,
-      "minPrice": 6,
-      "maxPrice": 6,
-      "medianPrice": 6,
-      "samples": [
-        6
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/2-for-ps2-nectar-price-2-litres-coke-zero-diet-coke-no-caffeine-diet-coke-coke-zero-cherry-or-cherry-float-no-caffeine-coke-zero-5059999": {
-      "currency": "GBP",
-      "lastPrice": 2,
-      "minPrice": 2,
-      "maxPrice": 2,
-      "medianPrice": 2,
-      "samples": [
-        2
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/community-fibre-full-fibre-broadband-1gbps-for-ps17pm-24m-selected-postcode-new-customers-up-to-ps150-switch-credit-5059863": {
-      "currency": "GBP",
-      "lastPrice": 492,
-      "minPrice": 492,
-      "maxPrice": 492,
-      "medianPrice": 492,
-      "samples": [
-        492
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/chad-valley-travel-backpack-play-toy-wcode-free-cc-5059804": {
-      "currency": "GBP",
-      "lastPrice": 3.25,
-      "minPrice": 3.25,
-      "maxPrice": 3.25,
-      "medianPrice": 3.25,
-      "regularMax": 15,
-      "samples": [
-        3.25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/ohs-45-x-40-x-30cm-santa-reindeer-cuddle-cushion-sold-dispatched-by-onlinehomeshop-5055442": {
-      "currency": "GBP",
-      "lastPrice": 9.99,
-      "minPrice": 9.99,
-      "maxPrice": 9.99,
-      "medianPrice": 9.99,
-      "samples": [
-        9.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/las-iguanas-10-fajita-chicken-taco-bites-350g-5056241": {
-      "currency": "GBP",
-      "lastPrice": 1.5,
-      "minPrice": 1.5,
-      "maxPrice": 1.5,
-      "medianPrice": 1.5,
-      "samples": [
-        1.5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/dyson-v10-konical-cordless-vacuum-cleaner-5059154": {
-      "currency": "GBP",
-      "lastPrice": 264.98,
-      "minPrice": 264.98,
-      "maxPrice": 264.98,
-      "medianPrice": 264.98,
-      "samples": [
-        264.98
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/tantomi-435l-expandable-travel-cabin-bagsbackpack-51-x-37-x-18-cm-5059880": {
-      "currency": "GBP",
-      "lastPrice": 9.99,
-      "minPrice": 9.99,
-      "maxPrice": 9.99,
-      "medianPrice": 9.99,
-      "samples": [
-        9.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/free-hot-drink-this-festive-season-with-york-park-ride-9-16-december-5058553": {
-      "currency": "GBP",
-      "lastPrice": 4,
-      "minPrice": 4,
-      "maxPrice": 4,
-      "medianPrice": 4,
-      "samples": [
-        4
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/star-trek-the-next-generation-4-movie-collection-4k-uhd-to-buy-prime-video-5059218": {
-      "currency": "GBP",
-      "lastPrice": 12.99,
-      "minPrice": 12.99,
-      "maxPrice": 12.99,
-      "medianPrice": 12.99,
-      "samples": [
-        12.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/shimano-br-mt200bl-mt200-disc-brake-set-rear-left-5058534": {
-      "currency": "GBP",
-      "lastPrice": 19.99,
-      "minPrice": 19.99,
-      "maxPrice": 19.99,
-      "medianPrice": 19.99,
-      "samples": [
-        19.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/auchentoshan-12-year-single-malt-lowland-scotch-whisky-triple-distilled-smooth-aged-in-ex-bourbon-and-sherry-casks-5059665": {
-      "currency": "GBP",
-      "lastPrice": 23.68,
-      "minPrice": 23.68,
-      "maxPrice": 23.68,
-      "medianPrice": 23.68,
-      "samples": [
-        23.68
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/samsung-galaxy-s26-fe-5g-128gb-sim-free-phone-graphite-claim-ps150-cashback-equivalent-to-ps329-5059900": {
-      "currency": "GBP",
-      "lastPrice": 469.98,
-      "minPrice": 469.98,
-      "maxPrice": 469.98,
-      "medianPrice": 469.98,
-      "samples": [
-        469.98
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/tonys-chocolonely-countdown-calendar-sainsburys-local-emersons-green-bristol-5059476": {
-      "currency": "GBP",
-      "lastPrice": 4.23,
-      "minPrice": 4.23,
-      "maxPrice": 4.23,
-      "medianPrice": 4.23,
-      "regularMax": 14.1,
-      "samples": [
-        4.23
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/acer-nitro-v16-ai-amd-ryzen-7-260-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5070-16-inch-gaming-laptop-automatic-discount-at-checkout-5058882": {
-      "currency": "GBP",
-      "lastPrice": 1199.99,
-      "minPrice": 1199.99,
-      "maxPrice": 1199.99,
-      "medianPrice": 1199.99,
-      "samples": [
-        1199.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://hotukdeals.com/deals/peroni-nastro-azzurro-italian-lager-24-x-330ml-5059785": {
-      "currency": "GBP",
-      "lastPrice": 20.99,
-      "minPrice": 20.99,
-      "maxPrice": 20.99,
-      "medianPrice": 20.99,
-      "samples": [
-        20.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/like-meat-vegane-fleischalternativen-fur-nur-149eur-bei-rewe-ab-1412-mit-coupon-1eur-2892101": {
-      "currency": "EUR",
-      "lastPrice": 1.49,
-      "minPrice": 1.49,
-      "maxPrice": 1.49,
-      "medianPrice": 1.49,
-      "samples": [
-        1.49
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/amazon-tweezerman-slant-pinzette-cinderella-disney-edition-full-size-keine-mini-fur-770-eur-prime-2891925": {
-      "currency": "EUR",
-      "lastPrice": 7.7,
-      "minPrice": 7.7,
-      "maxPrice": 7.7,
-      "medianPrice": 7.7,
-      "samples": [
-        7.7
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/ansmann-9v-akku-e-block-li-ion-340mah-mit-usb-c-ladebuchse-inkl-kabel-spar-abo-prime-ab-905-eur-2892042": {
-      "currency": "EUR",
-      "lastPrice": 9.16,
-      "minPrice": 9.16,
-      "maxPrice": 9.16,
-      "medianPrice": 9.16,
-      "samples": [
-        9.16
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/nintendo-switch-2-the-legend-zelda-40th-anniversary-edition-fur-55798eur-cdiscount-2892144": {
-      "currency": "EUR",
-      "lastPrice": 557.98,
-      "minPrice": 557.98,
-      "maxPrice": 557.98,
-      "medianPrice": 557.98,
-      "samples": [
-        557.98
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/kinopolis-groupon-schuler-special-x-max-kino-tickets-max-4-fur-alle-2d-filme-inkl-zuschlage-fur-5eur-bis-einschl-11-jahre-inkl-3d-2892113": {
-      "currency": "EUR",
-      "lastPrice": 5,
-      "minPrice": 5,
-      "maxPrice": 5,
-      "medianPrice": 5,
-      "samples": [
-        5
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/preisfehler-audi-e-tron-gt-rs-performance-quattro-mit-925-ps-680-kw-und-105-kwh-zum-barpeis-von-16689eur-1402437eur-inkl-uberfuhrung-2892142": {
-      "currency": "EUR",
-      "lastPrice": 16.689,
-      "minPrice": 16.689,
-      "maxPrice": 16.689,
-      "medianPrice": 16.689,
-      "samples": [
-        16.689
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/puky-sammeldeal-roller-zubehor-fur-kinder-zb-puky-move-roller-kinder-6-jahre-cityroller-klappbar-mit-tracker-halter-prime-2891603": {
-      "currency": "EUR",
-      "lastPrice": 99,
-      "minPrice": 99,
-      "maxPrice": 99,
-      "medianPrice": 99,
-      "samples": [
-        99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/amazonalza-lego-icons-der-herr-der-ringe-barad-dur-10333-2892093": {
-      "currency": "EUR",
-      "lastPrice": 378.99,
-      "minPrice": 378.99,
-      "maxPrice": 378.99,
-      "medianPrice": 378.99,
-      "samples": [
-        378.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/cb-deal-adidas-sammeldeal-adidas-originals-handball-spezial-6-farben-grossen-bis-49-13-2841718": {
-      "currency": "EUR",
-      "lastPrice": 65,
-      "minPrice": 65,
-      "maxPrice": 65,
-      "medianPrice": 65,
-      "samples": [
-        65
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/lego-star-wars-todesstern-75419-2891800": {
-      "currency": "EUR",
-      "lastPrice": 837.58,
-      "minPrice": 837.58,
-      "maxPrice": 837.58,
-      "medianPrice": 837.58,
-      "samples": [
-        837.58
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/prime-amazon-basics-runder-gusseisen-schmortopf-eingebrannt-zwei-griffe-19l-schwarz-zum-backen-grillen-schmoren-braten-2892061": {
-      "currency": "EUR",
-      "lastPrice": 17.25,
-      "minPrice": 17.25,
-      "maxPrice": 17.25,
-      "medianPrice": 17.25,
-      "samples": [
-        17.25
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/soyo-s5-air-mini-pc-2892047": {
-      "currency": "EUR",
-      "lastPrice": 258.52,
-      "minPrice": 258.52,
-      "maxPrice": 258.52,
-      "medianPrice": 258.52,
-      "samples": [
-        258.52
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/amazon-prime-hugo-boss-bottled-edt-200ml-fur-nur-4669-eur-ohne-eile-4622-eur-2891857": {
-      "currency": "EUR",
-      "lastPrice": 46.69,
-      "minPrice": 46.69,
-      "maxPrice": 46.69,
-      "medianPrice": 46.69,
-      "samples": [
-        46.69
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/elli-charger-connect-2-2891819": {
-      "currency": "EUR",
-      "lastPrice": 654.4,
-      "minPrice": 654.4,
-      "maxPrice": 654.4,
-      "medianPrice": 654.4,
-      "regularMax": 794,
-      "samples": [
-        654.4
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/telekom-netz-apple-iphone-17-pro-256gb-freenet-allnet-flat-100gb-50-mbits-5g-fur-4499eur-mtl-149eur-zz-50eur-rnm-2892053": {
-      "currency": "EUR",
-      "lastPrice": 1224.7,
-      "minPrice": 1224.7,
-      "maxPrice": 1224.7,
-      "medianPrice": 1224.7,
-      "samples": [
-        1224.7
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/prime-songmics-getrankekistenregal-aufbewahrungsregal-2-ebenen-105x81cm-2892077": {
-      "currency": "EUR",
-      "lastPrice": 24.04,
-      "minPrice": 24.04,
-      "maxPrice": 24.04,
-      "medianPrice": 24.04,
-      "samples": [
-        24.04
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/returnal-pc-co-op-fahig-third-person-shooter-playstation-studios-steam-key-metacritic-86-2882148": {
-      "currency": "EUR",
-      "lastPrice": 12.03,
-      "minPrice": 12.03,
-      "maxPrice": 12.03,
-      "medianPrice": 12.03,
-      "samples": [
-        12.03
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/foppapedretti-octopus-waschestander-18-arme-aus-buchenholz-zusammengeklappt-nur-14-17-cm-fur-7639-eur-2872382": {
-      "currency": "EUR",
-      "lastPrice": 76.39,
-      "minPrice": 76.39,
-      "maxPrice": 76.39,
-      "medianPrice": 76.39,
-      "samples": [
-        76.39
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/kamera-express-foto-gregor-fujifilm-x-t50-charcoal-silber-fujinon-xf-35mm-f20-r-wr-kit-fur-1349-eur-vergleichspreis-1648-eur-2842382": {
-      "currency": "EUR",
-      "lastPrice": 1.349,
-      "minPrice": 1.349,
-      "maxPrice": 1.349,
-      "medianPrice": 1.349,
-      "regularMax": 1.599,
-      "samples": [
-        1.349
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/dreame-blendlogic-hochleistungs-mixer-idetect-technologie-2-tritan-mixbecher-20-l700-ml2000-w-motor-2892084": {
-      "currency": "EUR",
-      "lastPrice": 69,
-      "minPrice": 69,
-      "maxPrice": 69,
-      "medianPrice": 69,
-      "samples": [
-        69
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/nachtmann-besteck-set-masterpiece-fur-2995eur-595eur-vsl-30-teilig-edelstahl-1810-2892098": {
-      "currency": "EUR",
-      "lastPrice": 35.9,
-      "minPrice": 35.9,
-      "maxPrice": 35.9,
-      "medianPrice": 35.9,
-      "samples": [
-        35.9
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/ugreen-finecam-lite-4k-uhd-webcam-autofokus-dual-mikrofon-objektivabdeckung-usb-ac-prime-2892002": {
-      "currency": "EUR",
-      "lastPrice": 27.67,
-      "minPrice": 27.67,
-      "maxPrice": 27.67,
-      "medianPrice": 27.67,
-      "samples": [
-        27.67
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/uncharted-legacy-of-thieves-collection-disc-playstation-5-amazon-prime-2892106": {
-      "currency": "EUR",
-      "lastPrice": 17.99,
-      "minPrice": 17.99,
-      "maxPrice": 17.99,
-      "medianPrice": 17.99,
-      "samples": [
-        17.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/beistellbett-iora-pro-creme-elegance-beige-breitehohetiefe-57688-8294-cm-schwarz-fur-16829eur-2892001": {
-      "currency": "EUR",
-      "lastPrice": 167.19,
-      "minPrice": 167.19,
-      "maxPrice": 167.19,
-      "medianPrice": 167.19,
-      "regularMax": 200,
-      "samples": [
-        167.19
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/champagner-magnum-15l-monopole-pommery-2891913": {
-      "currency": "EUR",
-      "lastPrice": 41.19,
-      "minPrice": 41.19,
-      "maxPrice": 41.19,
-      "medianPrice": 41.19,
-      "samples": [
-        41.19
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/bad-santa-2004-billy-bob-thornton-digital-auch-prime-2891929": {
-      "currency": "EUR",
-      "lastPrice": 3.99,
-      "minPrice": 3.99,
-      "maxPrice": 3.99,
-      "medianPrice": 3.99,
-      "samples": [
-        3.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/kitchenaid-zubehor-fleischwolf-5ksmfgca-zerkleinerer-gemusezerkleinerer-mit-spritzgebackvorsatz-in-5-formen-lieferdauer-beachten-2891951": {
-      "currency": "EUR",
-      "lastPrice": 49.99,
-      "minPrice": 49.99,
-      "maxPrice": 49.99,
-      "medianPrice": 49.99,
-      "samples": [
-        49.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://mydealz.de/deals/kinder-spielturm-anlage-tunnel-und-schiff-mit-rutsche-piraten-12-x-7-x-52-m-2892062": {
-      "currency": "EUR",
-      "lastPrice": 19.979,
-      "minPrice": 19.979,
-      "maxPrice": 19.979,
-      "medianPrice": 19.979,
-      "samples": [
-        19.979
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/alimentation-corsair-rm1000e-1000w-cybenetics-platinum-3480541": {
-      "currency": "EUR",
-      "lastPrice": 124.9,
-      "minPrice": 124.9,
-      "maxPrice": 124.9,
-      "medianPrice": 124.9,
-      "samples": [
-        124.9
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/ecran-pc-gaming-samsung-odyssey-g5-g55t-34-incurve-165-hz-uwqhd-3480877": {
-      "currency": "EUR",
-      "lastPrice": 229.99,
-      "minPrice": 229.99,
-      "maxPrice": 229.99,
-      "medianPrice": 229.99,
-      "samples": [
-        229.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/stage-tour-manette-guitare-kramer-incluse-jeu-ps5-3481198": {
-      "currency": "EUR",
-      "lastPrice": 124.99,
-      "minPrice": 124.99,
-      "maxPrice": 124.99,
-      "medianPrice": 124.99,
-      "samples": [
-        124.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/pack-6l-5l-1l-offert-lait-demi-ecreme-agrilait-le-bon-lait-de-ma-normandie-3481399": {
-      "currency": "EUR",
-      "lastPrice": 5.65,
-      "minPrice": 5.65,
-      "maxPrice": 5.65,
-      "medianPrice": 5.65,
-      "samples": [
-        5.65
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/console-nintendo-switch-2-edition-40eme-anniversaire-de-la-legende-de-zelda-selection-de-magasin-3481833": {
-      "currency": "EUR",
-      "lastPrice": 489.99,
-      "minPrice": 489.99,
-      "maxPrice": 489.99,
-      "medianPrice": 489.99,
-      "samples": [
-        489.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/compresseur-dair-portable-xiaomi-mijia-2-2d-150-psi-2000-mah-6-modes-arret-automatique-ecran-digital-usb-c-3481716": {
-      "currency": "EUR",
-      "lastPrice": 28.14,
-      "minPrice": 28.14,
-      "maxPrice": 28.14,
-      "medianPrice": 28.14,
-      "samples": [
-        28.14
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/nintendo-switch-2-console-edition-40e-anniversaire-de-the-legend-of-zelda-3481818": {
-      "currency": "EUR",
-      "lastPrice": 519.99,
-      "minPrice": 519.99,
-      "maxPrice": 519.99,
-      "medianPrice": 519.99,
-      "samples": [
-        519.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/enregistreur-vocal-rexsun-carte-microsd-amovible-de-64-go-incluse-3480625": {
-      "currency": "EUR",
-      "lastPrice": 10.99,
-      "minPrice": 10.99,
-      "maxPrice": 10.99,
-      "medianPrice": 10.99,
-      "samples": [
-        10.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/pot-de-400g-de-pate-a-tartiner-nocciolata-cacao-et-noisettes-bio-via-143eur-sur-carte-fidelite-autres-conditionnements-disponibles-3481644": {
-      "currency": "EUR",
-      "lastPrice": 2.79,
-      "minPrice": 2.79,
-      "maxPrice": 2.79,
-      "medianPrice": 2.79,
-      "samples": [
-        2.79
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/pantalon-hiver-de-velo-vtt-noir-rockrider-taille-s-au-3xl-3481608": {
-      "currency": "EUR",
-      "lastPrice": 39.99,
-      "minPrice": 39.99,
-      "maxPrice": 39.99,
-      "medianPrice": 39.99,
-      "samples": [
-        39.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/baskets-nike-air-jordan-3-retro-note-nice-tailles-du-41-au-445-3480336": {
-      "currency": "EUR",
-      "lastPrice": 126,
-      "minPrice": 126,
-      "maxPrice": 126,
-      "medianPrice": 126,
-      "samples": [
-        126
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/sac-de-transport-trekking-simond-duffel-500-extend-30l-a-40l-format-cabine-garanti-10-ans-toile-deperlante-3481677": {
-      "currency": "EUR",
-      "lastPrice": 29.99,
-      "minPrice": 29.99,
-      "maxPrice": 29.99,
-      "medianPrice": 29.99,
-      "samples": [
-        29.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/xteink-x4-classic-liseuse-electronique-3480660": {
-      "currency": "EUR",
-      "lastPrice": 48.83,
-      "minPrice": 48.83,
-      "maxPrice": 48.83,
-      "medianPrice": 48.83,
-      "samples": [
-        48.83
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/gears-of-war-reloaded-sur-ps5-via-20eur-sur-la-carte-selection-de-magasins-3481193": {
-      "currency": "EUR",
-      "lastPrice": 19.99,
-      "minPrice": 19.99,
-      "maxPrice": 19.99,
-      "medianPrice": 19.99,
-      "samples": [
-        19.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/console-nintendo-switch-2-edition-40eme-anniversaire-de-the-legend-of-zelda-3481798": {
-      "currency": "EUR",
-      "lastPrice": 549.99,
-      "minPrice": 549.99,
-      "maxPrice": 549.99,
-      "medianPrice": 549.99,
-      "samples": [
-        549.99
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/precommandecarte-fidelite-peluche-du-louveteau-28cm-le-loup-mal-aime-3481117": {
-      "currency": "EUR",
-      "lastPrice": 19.9,
-      "minPrice": 19.9,
-      "maxPrice": 19.9,
-      "medianPrice": 19.9,
-      "samples": [
-        19.9
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/videoprojecteur-xgimi-elfin-flip-4k-3480283": {
-      "currency": "EUR",
-      "lastPrice": 711.55,
-      "minPrice": 711.55,
-      "maxPrice": 711.55,
-      "medianPrice": 711.55,
-      "samples": [
-        711.55
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/22-sur-une-selection-de-lego-ex-75442-lego-star-wars-le-chasseur-n-1-du-mandalorien-a-14249eur-3481738": {
-      "currency": "EUR",
-      "lastPrice": 142.49,
-      "minPrice": 142.49,
-      "maxPrice": 142.49,
-      "medianPrice": 142.49,
-      "samples": [
-        142.49
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/tefal-faitout-duetto-acier-inox-avec-couvercle-filtrant-24-cm-compatible-induction-becs-verseurs-et-graduations-internes-3480626": {
-      "currency": "EUR",
-      "lastPrice": 27.05,
-      "minPrice": 27.05,
-      "maxPrice": 27.05,
-      "medianPrice": 27.05,
-      "samples": [
-        27.05
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/packtalk-edge-3480672": {
-      "currency": "EUR",
-      "lastPrice": 233.54,
-      "minPrice": 233.54,
-      "maxPrice": 233.54,
-      "medianPrice": 233.54,
-      "samples": [
-        233.54
-      ],
-      "lastSeenAt": 1796813686465,
-      "firstSeenAt": 1796813686465
-    },
-    "https://dealabs.com/bons-plans/amd-ryzen-7-9850x3d-8-coeurs-47-ghz-en-mode-basse-consommation-56-ghz-en-mode-boost-96-mo-de-cache-l3-socket-am5-ddr5-120-w-tdp-3481116": {
-      "currency": "EUR",
-      "lastPrice": 356.17,
-      "minPrice": 356.17,
-      "maxPrice": 356.17,
-      "medianPrice": 356.17,
-      "samples": [
-        356.17
       ],
       "lastSeenAt": 1796813686465,
       "firstSeenAt": 1796813686465
